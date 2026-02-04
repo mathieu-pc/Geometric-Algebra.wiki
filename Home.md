@@ -16,8 +16,20 @@ $$
 
 Generally, the metric gives $1$.
 
-Following these properties, we can define the scalar product as the symmetrized product.
+Following these properties, we can define the scalar, or "inner", product as the symmetrized product.
 
 $$
-a\cdot b = \frac{ab+ba}{2}
+a\cdot b \equiv \frac{ab+ba}{2}
+$$
+
+We can also define an anti-symmetric product.
+
+$$
+a \wedge b \equiv \frac{ab-ba}{2}
+$$
+
+Together, these products generate the complete vector product.
+
+$$
+ab = a \cdot b + a \wedge b
 $$

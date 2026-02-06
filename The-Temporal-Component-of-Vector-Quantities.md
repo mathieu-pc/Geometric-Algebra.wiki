@@ -10,4 +10,14 @@ $$
 \mathbf{\nabla}\cdot\mathbf{v}=0
 $$
 
-However, the square of temporal unit vector $\hat{\mathbf{t}}$ produces the inverse of the square of the spatial unit vectors. Then, we have to choose whether to set the temporal component of $\mathbf{\nabla}$ or $\mathbf{v}$ negative. Let us enforce that spacetime rotations on four-vector quantities is a meaningful transformation and take the momentum $\vec{\mathbf{p}} \pm \hat{\mathbf{t}} cm$ as an example. This vector quantity obeys our condition that is has a well defined conservation equation.
+However, the square of temporal unit vector $\hat{\mathbf{t}}$ produces the inverse of the square of the spatial unit vectors. Then, we have to choose whether to set the temporal component of $\mathbf{\nabla}$ or $\mathbf{v}$ negative. We introduce another pseudo-negative $\uparrow$ and $\downarrow$ to denote the choice whether the temporal component of $\mathbf{\nabla}$ or $\mathbf{v}$ is negative.
+
+Then;
+
+$$
+\mathbf{\nabla}={\uparrow} \hat{\mathbf{t}} c^{-1} \partial_t + \vec{\mathbf{\nabla}}
+$$
+and conserved quantities are
+$$
+\mathbf{v}={\downarrow} \hat{\mathbf{t}} c^{-1} u + \vec{\mathbf{v}}
+$$

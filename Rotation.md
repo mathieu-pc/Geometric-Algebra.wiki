@@ -23,6 +23,29 @@ $$
 
 Multivectors of even order (scalars and bivectors in this instance) are free to shift on orthogonal components through an even number of anti-commutations. This cancels the $-\theta/2$ rotation against the $\theta/2$ rotation for these components. Meanwhile, odd order co-planar components (vectors)  will cause the $-\theta/2$ to be flipped positive, promoting the rotation to a complete $\theta$. The bivector $\hat{\mathbf{x}}\hat{\mathbf{y}}$ is not rotated on its own plane.
 
-# Spacetime Rotations
+# Spacetime Rotations #
 
 We can extent rotations to spacetime bivectors (ex: $\hat{\mathbf{t}}\hat{\mathbf{x}}$). While the rotation on a purely spatial bivector can be easily interpreted as a reference frame rotation, the spacetime rotation of the reference frame is less evident in its interpretation.
+
+We have the following rotations:
+
+$$
+\exp\left(-\hat{\mathbf{t}}\hat{\mathbf{x}} \frac{\theta}{2} \right)
+\hat{\mathbf{t}}
+\exp\left(+\hat{\mathbf{t}}\hat{\mathbf{x}} \frac{\theta}{2} \right)=
+\hat{\mathbf{t}}
+\cosh \theta
+\mp
+\hat{\mathbf{x}} \sinh \theta
+$$
+
+$$
+\exp\left(-\hat{\mathbf{t}}\hat{\mathbf{x}} \frac{\theta}{2} \right)
+\hat{\mathbf{x}}
+\exp\left(+\hat{\mathbf{t}}\hat{\mathbf{x}} \frac{\theta}{2} \right)=
+\hat{\mathbf{x}}
+\cosh \theta
+\mp
+\hat{\mathbf{t}} \sinh \theta
+$$
+

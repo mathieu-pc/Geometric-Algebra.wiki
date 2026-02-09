@@ -33,3 +33,35 @@ Together, these products generate the complete vector product.
 $$
 ab = a \cdot b + a \wedge b
 $$
+
+# Notation and Convention
+
+## Classical Vectors
+
+Classical vectors are written with the vector arrow $\rightarrow$. Example: $\vec{F}$. These vectors are purely spatial ($\hat{\mathbf{x}},\hat{\mathbf{y}},\hat{\mathbf{z}}$) and usually cannot be space-time rotated into physically meaningful quantities.
+
+## Geometric Algebra Multivectors
+
+Geometric Algebra multivectors can be scalars, vectors, bivectors, trivectors or quadrivectors. Usually, the highest order necessary for physics is that of bivectors. They are noted in bold without the vector arrow. For example, the electric field bivector is noted $\mathbf{E}$.
+
+## Metric
+
+We have three spacial dimensions $\hat{\mathbf{x}},\hat{\mathbf{y}},\hat{\mathbf{z}}$ and a temporal dimension $\hat{\mathbf{t}}$. By definition, unit vectors must have a real square and a unit absolute square.
+
+$$
+\hat{e}^2 \in \mathbb{R}
+\quad \mathrm{and} \quad 
+\left|\hat{e}^2\right|=1
+$$
+
+For the temporal dimension to be unique, its unit vector square must therefore be the negative of the square of the spatial unit vectors.
+
+$$
+-\hat{\mathbf{t}}=\hat{\mathbf{x}} = \hat{\mathbf{y}} = \hat{\mathbf{z}}
+$$
+
+Then, we have the choice to either set the temporal unit square as negative or positive unity. I tried writing using $\pm$ symbols where this choice applied, but found it to overly muddy the writing. I choose to set $\hat{\mathbf{t}}^2=-1$ such that the notation remains compatible with classical physics. For example, the power equation remains true.
+
+$$
+p= \vec{F}\cdot\vec{v}
+$$

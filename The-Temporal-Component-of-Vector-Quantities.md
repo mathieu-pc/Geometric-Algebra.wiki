@@ -19,5 +19,5 @@ $$
 $$
 and conserved quantities are
 $$
-\mathbf{v}={\downarrow} \hat{\mathbf{t}} c^{-1} u + \vec{\mathbf{v}}
+\mathbf{v}={\downarrow} \hat{\mathbf{t}} c u + \vec{\mathbf{v}}
 $$

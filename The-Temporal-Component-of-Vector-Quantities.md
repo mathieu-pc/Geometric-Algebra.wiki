@@ -10,14 +10,14 @@ $$
 \mathbf{\nabla}\cdot\mathbf{v}=0
 $$
 
-However, the square of temporal unit vector $\hat{\mathbf{t}}$ produces the inverse of the square of the spatial unit vectors. Then, we have to choose whether to set the temporal component of $\mathbf{\nabla}$ or $\mathbf{v}$ negative. We introduce another pseudo-negative $\uparrow$ and $\downarrow$ to denote the choice whether the temporal component of $\mathbf{\nabla}$ or $\mathbf{v}$ is negative.
+However, the square of temporal unit vector $\hat{\mathbf{t}}$ produces the inverse of the square of the spatial unit vectors. Then, we have to choose whether to set the temporal component of $\mathbf{\nabla}$ or $\mathbf{v}$ negative. I have found that setting the temporal component of $\mathbf{v}$ to be negative yields more elegant equations. This also allows $\mathbf{\nabla}$ to be understood as a completely mathematical operator oblivious to physics considerations.
 
 Then;
 
 $$
-\mathbf{\nabla}={\uparrow} \hat{\mathbf{t}} c^{-1} \partial_t + \vec{\mathbf{\nabla}}
+\mathbf{\nabla}=\hat{\mathbf{t}} c^{-1} \partial_t + \vec{\mathbf{\nabla}}
 $$
 and conserved quantities are
 $$
-\mathbf{v}={\downarrow} \hat{\mathbf{t}} c u + \vec{\mathbf{v}}
+\mathbf{v}=-\hat{\mathbf{t}} c u + \vec{\mathbf{v}}
 $$

@@ -57,10 +57,10 @@ $$
 For the temporal dimension to be unique, its unit vector square must therefore be the negative of the square of the spatial unit vectors.
 
 $$
--\hat{\mathbf{t}}=\hat{\mathbf{x}} = \hat{\mathbf{y}} = \hat{\mathbf{z}}
+-\hat{\mathbf{t}}^2=\hat{\mathbf{x}}^2 = \hat{\mathbf{y}}^2 = \hat{\mathbf{z}}^2
 $$
 
-Then, we have the choice to either set the temporal unit square as negative or positive unity. I tried writing using $\pm$ symbols where this choice applied, but found it to overly muddy the writing. I choose to set $\hat{\mathbf{t}}^2=-1$ such that the notation remains compatible with classical physics. For example, the power equation remains true.
+Then, we have the choice to either set the temporal unit square as negative or positive unity. I tried writing using $\pm$ symbols where this choice applied, but found it to overly muddy the writing. I choose to set $\hat{\mathbf{t}}^2=-1$ such that the notation remains compatible with classical physics. For example, the power equation remains true and its interpretation unchanged.
 
 $$
 p= \vec{F}\cdot\vec{v}

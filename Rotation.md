@@ -35,7 +35,7 @@ $$
 \exp\left(+\hat{\mathbf{t}}\hat{\mathbf{x}} \frac{\theta}{2} \right)=
 \hat{\mathbf{t}}
 \cosh \theta
--
+\-
 \hat{\mathbf{x}} \sinh \theta
 $$
 
@@ -45,7 +45,7 @@ $$
 \exp\left(+\hat{\mathbf{t}}\hat{\mathbf{x}} \frac{\theta}{2} \right)=
 \hat{\mathbf{x}}
 \cosh \theta
--
+\-
 \hat{\mathbf{t}} \sinh \theta
 $$
 

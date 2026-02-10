@@ -29,7 +29,7 @@ $$
 \left( (- \downarrow \hat{\mathbf{t}} )\vec{\mathbf{E}} \right)
 $$
 
-<details open>
+<details>
 <summary> Derivation </summary>
 
 <p>For $\mathbf{j}=\downarrow\rho \hat{\mathbf{t}}$ and $\vec{\mathbf{E}}=E\hat{\mathbf{x}}$:<p>
@@ -54,7 +54,7 @@ $$
 \mathbf{f} \cdot \hat{\mathbf{t}} = -\downarrow p
 $$
 
-<details open>
+<details>
 <summary> Derivation </summary>
 
 <p>We can ignore the time component of $\mathbf{j}$ since it corresponds to the spatial force terms.

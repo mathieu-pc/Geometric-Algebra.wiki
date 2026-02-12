@@ -52,6 +52,7 @@ $$
 <p>For $\mathbf{j}=-\rho \hat{\mathbf{t}}$ and $\vec{\mathbf{E}}=E\hat{\mathbf{x}}$:<p>
 <p>$\mathbf{f}=\mathbf{j}\wedge\left( \hat{\mathbf{t}} \vec{\mathbf{E}} \right)$<p>
 <p>$\mathbf{f}=\frac{\mathbf{j}\hat{\mathbf{t}}\vec{\mathbf{E}} - \hat{\mathbf{t}}\vec{\mathbf{E}}\mathbf{j}}{2}$<p>
+<p>Note $\hat{\mathbf{t}}\perp\vec{\mathbf{E}}$.
 <p>$\mathbf{f}=\frac{\mathbf{j}\hat{\mathbf{t}}\vec{\mathbf{E}} + \vec{\mathbf{E}}\hat{\mathbf{t}}\mathbf{j}}{2}$<p>
 <p>${\mathbf{f}=\rho\ \vec{\mathbf{E}}}$<p>
 
@@ -145,4 +146,32 @@ $$
 
 $$
 \mathbf{f} = \mathbf{j} \wedge \mathbf{F}
+$$
+
+# The Electromagnetic Field Bivector as a Standalone Theory
+
+In the previous sections, we have derived the electromagnetic bivector from classical electromagnetism. However, it can be defined without the intervention of classical electromagnetism.
+
+Let $\mathbf{F}$ be a conserved quantity with source $\mathbf{j}$.
+
+$$
+\nabla\mathbf{F}=\mathbf{j}
+$$
+
+We also define $\mathbf{F}$ as acting anti-symmetrically on $\mathbf{j}$ to give the force.
+
+$$
+\mathbf{f}=\mathbf{j} \wedge \mathbf{F}
+$$
+
+The anti-symmetry can be interpreted as arising from the action-reaction principal, with all forces being accompanied by their opposite. This is also a statement of the conservation of momentum. We can apply this to the source equation.
+
+$$
+\left(\nabla\mathbf{F}\right) \wedge \mathbf{F}=\mathbf{j}\wedge\mathbf{F}
+$$
+
+Because $\nabla\mathbf{F}$ gives a vector quantity, this product anti-commutes.
+
+$$
+\left(\nabla\hat{\wedge} \mathbf{F}\right) \hat{\wedge} \mathbf{F}=\mathbf{j}\wedge\mathbf{F}
 $$

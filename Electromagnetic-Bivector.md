@@ -1,14 +1,31 @@
 The charge has a continuity equation.
 
 $$
-\partial_t \rho + \vec{\nabla} \cdot \vec{\bf{j}}
+\partial_t \rho + \vec{\nabla} \cdot \vec{\bf{j}}=0
 $$
 
-The charge $\rho$ and current $\vec{\bf{j}}$ are therefore integrated into a single four-vector.
+$$
+\vec{\bf{j}}\={\rho\vec{\beta}},\quad \vec{\beta} = \vec{\mathbf{v}} / c
+$$
+
+
+
+
+This continuity equation describes how for a given position the increase of charge density $\rho$ is given by the difference of flow $\vec{\bf{j}}$ into this position.
+
+
+The charge $\rho$ and current $\vec{\bf{j}}$ are therefore regrouped into a single four-vector by assigning $\rho$ to the temporal component.
 
 $$
 \mathbf{j}\= - \rho \hat{\mathbf{t}} + \vec{\mathbf{j}}
 $$
+
+The negative sign arises from $\hat{\mathbf{t}}^2=-\hat{\mathbf{x}}$. We can then write the charge continuity equation in its complete form.
+
+$$
+\nabla \cdot \mathbf{j} =0
+$$
+
 
 # Electric Field
 The classical electric field gives the electric force when applied to the static charge.
@@ -20,7 +37,7 @@ $$
 \vec{\mathbf{E}}
 $$
 
-However, as we have noted, the charge corresponds to the temporal component of a four-vector. Then, the complete writing of this equation is in fact:
+However, as we have noted, the charge corresponds to the temporal component of a four-vector. The electric force equation can be written in terms of the four-charge by introducing a time component to the electric field, converting the electric field into a bivector.
 
 $$
 \mathbf{f}=
@@ -66,13 +83,15 @@ $$
 The product of the force by the velocity is the power.
 </details>
 
-The temporal component of the force is the power. This result should be intuitive. Momentum is the conserved quantity that arises from spacial symmetry. Energy that from temporal symmetry. They naturally are the same quantity in four-vector notation.
+The temporal component of the force is the power. This result should be intuitive. Momentum is the conserved quantity that arises from spacial symmetry. Energy that from temporal symmetry. See Noether's Theorem. The momentum and energy naturally are the same quantity in four-vector notation. Since the spacial component of force describes the rate of change of momentum, its time component describes the rate of change of energy.
 
 The electric field bi-vector can then be understood as the space-time bi-vector which projects
 * the temporal component of the four-charge into force,
 * the spatial component of the four-charge into work.
 
 Choosing either left or right multiplication of the field introduces another sign convention.
+
+Note that the bivector $\mathbf{E}$ is a space-time bivector. It regroups all the space-time orientations a bivector can have.
 
 # Magnetic Field
 
@@ -82,8 +101,48 @@ $$
 \vec{\mathbf{f}} = \vec{\mathbf{j}} \times \vec{\mathbf{B}}
 $$
 
-However, this equation is incomplete. The cross product operation is ill defined and cannot be applied to a four-vector like the four charge. To generalize it, we can turn to the bivector expression of a cross product by a pseudo-vector using the bivector $\mathbf{B}$.
+However, this equation is incomplete. The cross product operation is ill defined and cannot be applied to a four-vector like the four charge.
+
+We can note that the cross product is anti-symmetric and projects $\vec{\mathbf{j}}$ to its orthogonal direction on the plane normal to $\vec{\mathbf{B}}$. This corresponds to a bivector multiplication. For example:
+
+$$
+\hat{\mathbf{x}} \times \hat{\mathbf{z}} = \hat{\mathbf{x}} \left(-\hat{\mathbf{x}}\hat{\mathbf{y}} \right)
+$$
+
+From this, we can construct the equivalence between the pseudo-vector $\vec{\mathbf{B}}$ and its Bivector $\mathbf{B}$.
+
+$$
+\mathbf{B}=- \hat{\mathbf{x}}\hat{\mathbf{y}}\hat{\mathbf{z}} \vec{\mathbf{B}}
+$$
+
+The anti-symmetric property of the cross product is maintained by use of the anti-symmetric product operator.
 
 $$
 \mathbf{f} = \mathbf{j} \wedge \mathbf{B}
+$$
+
+Note that the bivector $\mathbf{B}$ is a spacial bivector. It regroups all the space-space orientations a bivector can have.
+
+# Electromagnetic Field
+
+In classical electromagnetism, the electromagnetic force, sometimes referred to as the Lorentz force, is written by regrouping the electric and magnetic forces together.
+
+$$
+\vec{\mathbf{f}} = \rho\left(­\vec{\mathbf{E}}+ \vec{\beta}\times \vec{\mathbf{B}}\right)
+$$
+
+This is sometimes used to argue that the electric field and magnetic field are one. However, to a skeptical mind, this writing may appear unconvincing. Geometric algebra makes the argument much clearer. We can note the total electromagnetic force as the anti-symmetric product between the charge and the sum of the electric and magnetic field.
+
+$$
+\mathbf{f} = \mathbf{j} \wedge \left(\mathbf{E}+\mathbf{B}\right)
+$$
+
+Because $\mathbf{E}$ is a spacetime bivector and $\mathbf{B}$ a spacial bivector, they together regroup all possible orientations a bivector can have. It is then evident that $\mathbf{E}$ is the temporal orientations of some total electromagnetic field bivector $\mathbf{F}$ while $\mathbf{B}$ is its purely spacial components.
+
+$$
+\mathbf{F}\equiv\mathbf{E}+\mathbf{B}
+$$
+
+$$
+\mathbf{f} = \mathbf{j} \wedge \mathbf{F}
 $$

@@ -73,3 +73,17 @@ The electric field bi-vector can then be understood as the space-time bi-vector 
 * the spatial component of the four-charge into work.
 
 Choosing either left or right multiplication of the field introduces another sign convention.
+
+# Magnetic Field
+
+In classical electromagnetism, the force $\vec{\mathbf{f}}$ of a magnetic field $\vec{\mathbf{j}}$ acting on a charge $\vec{\mathbf{j}}$ is given by the cross product of the charge by the field.
+
+$$
+\vec{\mathbf{f}} = \vec{\mathbf{j}} \times \vec{\mathbf{B}}
+$$
+
+However, this equation is incomplete. The cross product operation is ill defined and cannot be applied to a four-vector like the four charge. To generalize it, we can turn to the bivector expression of a cross product by a pseudo-vector using the bivector $\mathbf{B}$.
+
+$$
+\mathbf{f} = \mathbf{j} \wedge \mathbf{B}
+$$

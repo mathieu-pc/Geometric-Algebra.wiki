@@ -155,7 +155,7 @@ In the previous sections, we have derived the electromagnetic bivector from clas
 Let $\mathbf{F}$ be a conserved quantity with source $\mathbf{j}$.
 
 $$
-\nabla\mathbf{F}=\mathbf{j}
+\nabla\wedge\mathbf{F}=\mathbf{j}
 $$
 
 We also define $\mathbf{F}$ as acting anti-symmetrically on $\mathbf{j}$ to give the force.
@@ -173,5 +173,18 @@ $$
 Because $\nabla\mathbf{F}$ gives a vector quantity, this product anti-commutes.
 
 $$
-\left(\nabla\hat{\wedge} \mathbf{F}\right) \hat{\wedge} \mathbf{F}=\mathbf{j}\wedge\mathbf{F}
+\left(\nabla \wedge \mathbf{F}\right) \wedge \mathbf{F}=\mathbf{j}\wedge\mathbf{F}
+$$
+
+We have established that the time component of the force gives the energy. Let us study this component.
+
+$$
+\left(\left(\nabla \wedge \mathbf{F}\right) \wedge \mathbf{F}\right) \cdot \hat{\mathbf{t}}=\left(\mathbf{j}\wedge\mathbf{F}\right)\cdot \hat{\mathbf{t}}
+$$
+
+The right-hand-side can be written only in terms of the temporal component $\mathbf{E}$ of $\mathbf{F}$.
+
+
+$$
+\left(\left(\nabla \wedge \mathbf{F}\right) \wedge \mathbf{F}\right) \cdot \hat{\mathbf{t}}= \mathbf{j} \wedge \mathbf{E} \cdot \hat{\mathbf{t}}
 $$

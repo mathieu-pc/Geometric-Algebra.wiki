@@ -16,22 +16,22 @@ $$
 
 Generally, the metric gives $1$.
 
-Following these properties, we can define the scalar, or "inner", product as the symmetrized product.
+Following these properties, we can define a symmetric product.
 
 $$
-a\cdot b \equiv \frac{ab+ba}{2}
+a \hat{\cdot} b \equiv \frac{ab+ba}{2}
 $$
 
 We can also define an anti-symmetric product.
 
 $$
-a \wedge b \equiv \frac{ab-ba}{2}
+a \hat{\wedge} b \equiv \frac{ab-ba}{2}
 $$
 
-Together, these products generate the complete vector product.
+Together, these products generate the complete geometric product.
 
 $$
-ab = a \cdot b + a \wedge b
+ab = a \hat{\cdot} b + a \hat{\wedge} b
 $$
 
 # Notation and Convention

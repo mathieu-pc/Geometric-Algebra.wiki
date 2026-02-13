@@ -19,22 +19,26 @@ Generally, the metric gives $1$.
 Following these properties, we can define a symmetric product.
 
 $$
-a \hat{\cdot} b \equiv \frac{ab+ba}{2}
+a \cdot b \equiv \frac{ab+ba}{2}
 $$
+
+Note that the " $\cdot$ " operation here is the symmetric product not to be confused with the inner product. Both the inner and symmetric products act as the scalar product when $a$ and $b$ are vectors.
 
 We can also define an anti-symmetric product.
 
 $$
-a \hat{\wedge} b \equiv \frac{ab-ba}{2}
+a \wedge b \equiv \frac{ab-ba}{2}
 $$
 
-Together, these products generate the complete geometric product.
+Together, these products complete the geometric product.
 
 $$
-ab = a \hat{\cdot} b + a \hat{\wedge} b
+ab = a \cdot b + a \wedge b
 $$
 
 # Notation and Convention
+
+Several choices of convention must be made such as the sign of the sign of the metric (-1,1,1,1) or (1,-1,-1,-1). These choices do not impact the retrieved physics. Where possible, conventions and notation choices will be taken to allow consistency with classical physics.
 
 ## Classical Vectors
 

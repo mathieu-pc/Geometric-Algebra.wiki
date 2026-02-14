@@ -173,18 +173,9 @@ $$
 Because $\nabla\mathbf{F}$ gives a vector quantity, this product anti-commutes.
 
 $$
-\left(\nabla \wedge \mathbf{F}\right) \wedge \mathbf{F}=\mathbf{j}\wedge\mathbf{F}
+\left(\nabla \mathbf{F}\right) \mathbf{F}=\mathbf{j}\mathbf{F}
 $$
 
-We have established that the time component of the force gives the energy. Let us study this component.
-
 $$
-\left(\left(\nabla \wedge \mathbf{F}\right) \wedge \mathbf{F}\right) \cdot \hat{\mathbf{t}}=\left(\mathbf{j}\wedge\mathbf{F}\right)\cdot \hat{\mathbf{t}}
-$$
-
-The right-hand-side can be written only in terms of the temporal component $\mathbf{E}$ of $\mathbf{F}$.
-
-
-$$
-\left(\left(\nabla \wedge \mathbf{F}\right) \wedge \mathbf{F}\right) \cdot \hat{\mathbf{t}}= \mathbf{j} \wedge \mathbf{E} \cdot \hat{\mathbf{t}}
+\hat{t}\wedge F = t^2 \vec{E}
 $$

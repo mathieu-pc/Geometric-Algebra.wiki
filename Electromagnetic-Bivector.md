@@ -155,7 +155,7 @@ In the previous sections, we have derived the electromagnetic bivector from clas
 Let $\mathbf{F}$ be a conserved quantity with source $\mathbf{j}$.
 
 $$
-\nabla\wedge\mathbf{F}=\mathbf{j}
+\nabla \mathbf{F}=\mathbf{j}
 $$
 
 We also define $\mathbf{F}$ as acting anti-symmetrically on $\mathbf{j}$ to give the force.
@@ -167,15 +167,16 @@ $$
 The anti-symmetry can be interpreted as arising from the action-reaction principal, with all forces being accompanied by their opposite. This is also a statement of the conservation of momentum. We can apply this to the source equation.
 
 $$
-\left(\nabla\mathbf{F}\right) \wedge \mathbf{F}=\mathbf{j}\wedge\mathbf{F}
+\left(\nabla\mathbf{F}\right)\mathbf{F}=\mathbf{j}\mathbf{F}
 $$
 
-Because $\nabla\mathbf{F}$ gives a vector quantity, this product anti-commutes.
+We can take the time component.
 
 $$
-\left(\nabla \mathbf{F}\right) \mathbf{F}=\mathbf{j}\mathbf{F}
+\left\langle \left(\nabla\mathbf{F}\right)\mathbf{F} \right\rangle_t=\left\langle \mathbf{j}\mathbf{F} \right\rangle_t
 $$
 
+
 $$
-\hat{t}\wedge F = t^2 \vec{E}
+\left\langle \left(\nabla\mathbf{F}\right)\mathbf{F} \right\rangle_t=\left\langle \mathbf{j}\wedge \mathbf{E} \right\rangle_t
 $$

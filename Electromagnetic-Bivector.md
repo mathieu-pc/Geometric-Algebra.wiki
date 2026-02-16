@@ -164,7 +164,7 @@ $$
 \mathbf{f}=\mathbf{j} \wedge \mathbf{F}
 $$
 
-The anti-symmetry can be interpreted as arising from the action-reaction principal, with all forces being accompanied by their opposite. This is also a statement of the conservation of momentum. We can apply this to the source equation.
+The anti-symmetry can be interpreted as arising from the action-reaction principal, with all forces being met by an equal opposite. This is also a statement of the conservation of momentum. We can apply this to the source equation.
 
 $$
 \left(\nabla\mathbf{F}\right)\mathbf{F}=\mathbf{j}\mathbf{F}
@@ -176,7 +176,10 @@ $$
 \left\langle \left(\nabla\mathbf{F}\right)\mathbf{F} \right\rangle_t=\left\langle \mathbf{j}\mathbf{F} \right\rangle_t
 $$
 
+Only $\mathbf{j}\wedge \mathbf{E}$ contributes to the RHS term.
 
 $$
 \left\langle \left(\nabla\mathbf{F}\right)\mathbf{F} \right\rangle_t=\left\langle \mathbf{j}\wedge \mathbf{E} \right\rangle_t
 $$
+
+On the LHS, the $\partial_t$ terms give a time component when applied to either repeated $\mathbf{B}$ or $\mathbf{E}$ terms.

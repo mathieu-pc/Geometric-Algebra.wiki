@@ -49,3 +49,23 @@ $$
 \hat{\mathbf{t}} \sinh \theta
 $$
 
+
+# Rotation Properties
+
+## Invariance
+
+Let $X$, $Y$ be two geometric objects. Then, $R\left(X\right)R\left(Y\right)=R\left(XY\right)$.
+
+<details> <summary> Proof </summary>
+Let $\hat{p}$ be the plane of the rotation.
+<p>$R\left(XY\right) = \exp(-\hat{p} \frac{\theta}{2}) XY \exp(\hat{p} \frac{\theta}{2})$</p>
+Using $\exp(\hat{p} \frac{\theta}{2})\exp(-\hat{p} \frac{\theta}{2}) = 1$, we can insert the missing exponentials to complete the rotations of $X$ and $Y$ individually.
+<p>$R\left(XY\right) = \exp(-\hat{p} \frac{\theta}{2}) X \exp(\hat{p} \frac{\theta}{2})\exp(-\hat{p} \frac{\theta}{2}) Y \exp(\hat{p} \frac{\theta}{2})$</p>
+<p>$R\left(XY\right) = R\left(X\right)R\left(Y\right)$</p>
+</details>
+
+The same follows for symmetric and anti-symmetric products as they can be expressed as geometric products.
+
+Consequently, geometric algebra equations are all rotation invariant (Lorentz invariant). So long as the involved quantities are actual physical quantities and not projections or other distortions, a geometric algebra equation will be true in all reference frames obtained from rotations or translations. For example, $\vec{\mathbf{E}}$ is actually $\mathbf{E}\hat{\mathbf{t}}$. Therefore, when rotating $\vec{\mathbf{E}}$, you aren't obtaining the rotation of the electric field but of the $\mathbf{E}\hat{\mathbf{t}}$ quantity.
+
+This makes the geometric algebra writing of equations that aren't Lorentz invariant tricky.

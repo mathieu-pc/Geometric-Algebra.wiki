@@ -28,3 +28,25 @@ $$
 $$
 \exp(\theta\hat{\mathbf{v}}) = \cosh (\theta) + \hat{\mathbf{v}} \sinh (\theta)
 $$
+
+This is easily derived by looking at the series representations of the sine, cosine and their hyperbolic counterparts.
+
+# Differential Equations
+Differential equations with the form
+
+$$
+\dot{\mathbf{x}}=\mathbf{x} \mathbf{k}
+$$
+
+can easily be solved using the exponential solution ansatz.
+
+$$
+\mathbf{x}=\mathbf{x}_0 \exp\left(\mathbf{k} t\right)
+$$
+
+Note that the exponential's product with its argument coefficient is symmetric.
+
+$$
+\mathbf{k} \exp\left(\mathbf{k}t\right) = \exp\left(\mathbf{k}t\right)\mathbf{k}
+$$
+

@@ -97,13 +97,13 @@ $$
 $$
 2\rho\vec{\mathbf{\beta}} \vec{\mathbf{E}} =
 \partial_t \left( \left|\mathbf{E}^2\right|+\left|\mathbf{B}^2\right| \right)
-+\nabla \cdot \left(\vec{\mathbf{E}} \wedge \mathbf{B}\right)
++2\nabla \cdot \left(\vec{\mathbf{E}} \wedge \mathbf{B}\right)
 $$
 
 Of course, the geometric algebra statement is also sufficient.
 
 $$
-\mathbf{j}\hat{\mathbf{t}}\mathbf{F} =
-\mathbf{\nabla}\mathbf{F}\hat{\mathbf{t}}\mathbf{F}
+2\mathbf{j}\hat{\mathbf{t}}\mathbf{F} =
+\mathbf{\nabla}\left(\mathbf{F}\hat{\mathbf{t}}\mathbf{F}\right)
 $$
 

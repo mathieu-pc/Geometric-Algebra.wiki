@@ -1,3 +1,8 @@
+### Recommended reading
+- [[Electromagnetic Field]]
+- [[Exponential of a Multivector]]
+---
+
 The electromagnetic field is defined as having a source $\mathbf{j}$.
 
 $$

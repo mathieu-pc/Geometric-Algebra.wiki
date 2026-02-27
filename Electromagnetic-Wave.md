@@ -24,10 +24,65 @@ $$
 \mathrm{ansatz} \quad\quad \mathbf{F}=\mathbf{F}_0 \exp\left( \mathbf{a}\left(\mathbf{k­}\cdot\mathbf{x}\right)\right)
 $$
 
-Since $\mathbf{a}\mathbf{F}_0$ and $\mathbf{F}_0$ both need to be bivectors, $\mathbf{a}$ must be of even rank; a scalar (rank 0), a bivector (rank 2) or a pseudo-vector (rank 4). Inserting the exponential solution into the wave equation gives a constraint on the wave vector $\mathbf{k­}$.
+Since $\mathbf{a}\mathbf{F}_0$ and $\mathbf{F}_0$ both need to be bivectors, $\mathbf{a}$ must be of even rank; a scalar (rank 0), a bivector (rank 2) or a pseudo-scalar (rank 4). Inserting the exponential solution into the wave equation gives a constraint on the wave vector $\mathbf{k­}$.
 
 $$
 \mathbf{a}^2 \mathbf{k}^2 = 0
 $$
 
-$\mathbf{a}$ must be of an orientation $\hat{\mathbf{a}}^2=1$ to satisfy the exponential properties. Consequently, $\mathbf{k}^2=0$ is forced and $\mathbf{k}$ is space-time shaped.
+$\mathbf{a}$ must be of an orientation $\hat{\mathbf{a}}^2=\pm1$ to satisfy the exponential properties. Consequently, $\mathbf{k}^2=0$ is forced.
+
+In the absence of medium, $\mathbf{j}=0$ and the gradient of the field is null.
+
+$$
+\nabla \mathbf{F} = 0
+$$
+
+Inserting the wave solution int his yields another constraint.
+
+$$
+\mathbf{F}\mathbf{k}\mathbf{a} = 0
+$$
+
+
+# Scalar Solutions
+
+We can first consider the ensemble of solutions where $\mathbf{a}$ is a scalar ($a=\pm1$). This leads to an exponential growing either in space or time. This violates the other field equations and thus scalar solutions can be discarded.
+
+# Pseudo-Scalar Solutions
+
+We can consider solutions with $\mathbf{a}=\hat{\mathbf{t}}\hat{\mathbf{x}}\hat{\mathbf{y}}\hat{\mathbf{z}}$.
+The pseudo scalar has $\mathbf{a}^2=-1$.
+
+$$
+\mathbf{F}=\mathbf{F}_0 \cos\left(\mathbf{k­}\cdot\mathbf{x}\right)+\mathbf{F}_0\mathbf{a}\sin\left(\mathbf{k­}\cdot\mathbf{x}\right)
+$$
+
+Using the vacuum field condition, we can constrain $\mathbf{F}_0$.
+
+$$
+\mathbf{F}_0 \mathbf{k}=0
+$$
+
+We can set our reference frame such that the spatial orientation of $\mathbf{k}$ is $\hat{\mathbf{z}}$.
+
+$$
+\mathbf{F}_0 k\left(\pm\hat{\mathbf{t}}+\hat{\mathbf{z}}\right)=0
+$$
+
+- $\mathbf{F}_0$ can't admit $\hat{\mathbf{t}}\hat{\mathbf{z}}$ solutions because no other bivector can generate $\hat{\mathbf{t}}$ vectors when multiplied by $\mathbf{k}$.
+- $\mathbf{F}_0$ can't admit $\hat{\mathbf{x}}\hat{\mathbf{y}}$ solutions because no other bivector can generate $\hat{\mathbf{x}}\hat{\mathbf{y}}\hat{\mathbf{z}}$ tri-vectors when multiplied by $\mathbf{k}$.
+- $\hat{\mathbf{t}}\hat{\mathbf{x}}$ multiplied to $\mathbf{k}$ generates $\hat{\mathbf{x}}$ and $\hat{\mathbf{t}}\hat{\mathbf{x}}\hat{\mathbf{z}}$ vectors, necessitating a $\hat{\mathbf{x}}\hat{\mathbf{z}}$ component to generate the same multi-vectors.
+- Likewise for $\hat{\mathbf{t}}\hat{\mathbf{y}}$ and $\hat{\mathbf{y}}\hat{\mathbf{z}}$.
+
+For example, if we take $\mathbf{k}=k\left(\hat{\mathbf{t}}+\hat{\mathbf{z}}\right)$ and an initial field with a $\hat{\mathbf{t}}\hat{\mathbf{x}}$, it must have an equal $-\hat{\mathbf{x}}\hat{\mathbf{z}}$ component.
+
+We can input an initial $\mathbf{F}_0 = \left(\hat{\mathbf{t}}\hat{\mathbf{x}}-\hat{\mathbf{x}}\hat{\mathbf{z}}\right) F_0$.
+
+$$
+\mathbf{F}=\hat{\mathbf{t}}\hat{\mathbf{x}} F_0 \cos\left(\mathbf{k­}\cdot\mathbf{x}\right)+\hat{\mathbf{t}}\hat{\mathbf{x}} F_0\hat{\mathbf{t}}\hat{\mathbf{x}}\hat{\mathbf{y}}\hat{\mathbf{z}}\sin\left(\mathbf{k­}\cdot\mathbf{x}\right)
+$$
+
+$$
+\mathbf{F}=\hat{\mathbf{t}}\hat{\mathbf{x}} F_0 \cos\left(\mathbf{k­}\cdot\mathbf{x}\right)+F_0\hat{\mathbf{y}}\hat{\mathbf{z}}\sin\left(\mathbf{k­}\cdot\mathbf{x}\right)
+$$

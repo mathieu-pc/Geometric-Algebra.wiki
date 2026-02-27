@@ -18,10 +18,10 @@ $$
 \nabla^2 \mathbf{F} = 0
 $$
 
-This is a series of exponential differential equations. It can be solved by assuming a separable solution.
+This is a series of exponential differential equations. It can be solved by assuming a separable solution dependent on the spacetime position $\mathbf{r}$.
 
 $$
-\mathrm{ansatz} \quad\quad \mathbf{F}=\mathbf{F}_0 \exp\left( \mathbf{a}\left(\mathbf{k­}\cdot\mathbf{x}\right)\right)
+\mathrm{ansatz} \quad\quad \mathbf{F}=\mathbf{F}_0 \exp\left( \mathbf{a}\left(\mathbf{k­}\cdot\mathbf{r}\right)\right)
 $$
 
 Since $\mathbf{a}\mathbf{F}_0$ and $\mathbf{F}_0$ both need to be bivectors, $\mathbf{a}$ must be of even rank; a scalar (rank 0), a bivector (rank 2) or a pseudo-scalar (rank 4). Inserting the exponential solution into the wave equation gives a constraint on the wave vector $\mathbf{k­}$.
@@ -55,7 +55,7 @@ We can consider solutions with $\mathbf{a}=\hat{\mathbf{t}}\hat{\mathbf{x}}\hat{
 The pseudo scalar has $\mathbf{a}^2=-1$.
 
 $$
-\mathbf{F}=\mathbf{F}_0 \cos\left(\mathbf{k­}\cdot\mathbf{x}\right)+\mathbf{F}_0\mathbf{a}\sin\left(\mathbf{k­}\cdot\mathbf{x}\right)
+\mathbf{F}=\mathbf{F}_0 \cos\left(\mathbf{k­}\cdot\mathbf{x}\right)+\mathbf{F}_0\mathbf{a}\sin\left(\mathbf{k­}\cdot\mathbf{r}\right)
 $$
 
 Using the vacuum field condition, we can constrain $\mathbf{F}_0$.
@@ -80,13 +80,13 @@ For example, if we take $\mathbf{k}=k\left(\hat{\mathbf{t}}+\hat{\mathbf{z}}\rig
 We can input an initial $\mathbf{F}_0 = \left(\hat{\mathbf{t}}\hat{\mathbf{x}}-\hat{\mathbf{x}}\hat{\mathbf{z}}\right) F_0$.
 
 $$
-\mathbf{F}=\left(\hat{\mathbf{t}}\hat{\mathbf{x}}-\hat{\mathbf{x}}\hat{\mathbf{z}}\right) F_0 \cos\left(\mathbf{k­}\cdot\mathbf{x}\right)+\left(\hat{\mathbf{t}}\hat{\mathbf{x}}-\hat{\mathbf{x}}\hat{\mathbf{z}}\right) F_0\hat{\mathbf{t}}\hat{\mathbf{x}}\hat{\mathbf{y}}\hat{\mathbf{z}}\sin\left(\mathbf{k­}\cdot\mathbf{x}\right)
+\mathbf{F}=\left(\hat{\mathbf{t}}\hat{\mathbf{x}}-\hat{\mathbf{x}}\hat{\mathbf{z}}\right) F_0 \cos\left(\mathbf{k­}\cdot\mathbf{r}\right)+\left(\hat{\mathbf{t}}\hat{\mathbf{x}}-\hat{\mathbf{x}}\hat{\mathbf{z}}\right) F_0\hat{\mathbf{t}}\hat{\mathbf{x}}\hat{\mathbf{y}}\hat{\mathbf{z}}\sin\left(\mathbf{k­}\cdot\mathbf{r}\right)
 $$
 
 $$
-\mathbf{F}=\left(\hat{\mathbf{t}}\hat{\mathbf{x}}-\hat{\mathbf{x}}\hat{\mathbf{z}}\right) F_0 \cos\left(\mathbf{k­}\cdot\mathbf{x}\right)
+\mathbf{F}=\left(\hat{\mathbf{t}}\hat{\mathbf{x}}-\hat{\mathbf{x}}\hat{\mathbf{z}}\right) F_0 \cos\left(\mathbf{k­}\cdot\mathbf{r}\right)
 +
-F_0\left(\hat{\mathbf{y}}\hat{\mathbf{z}}-\hat{\mathbf{t}}\hat{\mathbf{y}}\right)\sin\left(\mathbf{k­}\cdot\mathbf{x}\right)
+F_0\left(\hat{\mathbf{y}}\hat{\mathbf{z}}-\hat{\mathbf{t}}\hat{\mathbf{y}}\right)\sin\left(\mathbf{k­}\cdot\mathbf{r}\right)
 $$
 
 This wave can be written as the combination of an electric and magnetic helical wave.
@@ -100,9 +100,9 @@ F_0
 \right)
 \left(
 \hat{\mathbf{x}}
-\cos\left(\mathbf{k}\cdot\mathbf{x}\right)-
+\cos\left(\mathbf{k}\cdot\mathbf{r}\right)-
 \hat{\mathbf{y}}
-\sin\left(\mathbf{k}\cdot\mathbf{x}\right)
+\sin\left(\mathbf{k}\cdot\mathbf{r}\right)
 \right)
 $$
 
@@ -110,11 +110,12 @@ This finally simplifies.
 
 $$
 \mathbf{F}=
-F_0
-\sqrt{2}
-\hat{\mathbf{k}}
+A
+\mathbf{k}
 \hat{\mathbf{x}}
-\exp\left(-\hat{\mathbf{x}}\hat{\mathbf{y}} \mathbf{k} \cdot \mathbf{x}\right)
+\exp\left(-\hat{\mathbf{x}}\hat{\mathbf{y}} \mathbf{k} \cdot \mathbf{r}\right)
 $$
 
-To recap: here, $\hat{\mathbf{x}}\hat{\mathbf{y}}$ is the plane completely orthogonal to the propagation of the light. $\mathbf{F}$ is in the direction of its propagation $\hat{\mathbf{k}}$ times the helix $\hat{\mathbf{x}}\exp\left(-\hat{\mathbf{x}}\hat{\mathbf{y}} \mathbf{k} \cdot \mathbf{x}\right)$.
+Where $A$ is some scalar constant re-normalizing $F_0$.
+
+To recap: here, $\hat{\mathbf{x}}\hat{\mathbf{y}}$ is the plane completely orthogonal to the propagation of the light. $\mathbf{F}$ is in the direction of its propagation $\mathbf{k}$ times the helix $\hat{\mathbf{x}}\exp\left(-\hat{\mathbf{x}}\hat{\mathbf{y}} \mathbf{k} \cdot \mathbf{x}\right)$.

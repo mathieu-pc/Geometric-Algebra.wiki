@@ -80,9 +80,41 @@ For example, if we take $\mathbf{k}=k\left(\hat{\mathbf{t}}+\hat{\mathbf{z}}\rig
 We can input an initial $\mathbf{F}_0 = \left(\hat{\mathbf{t}}\hat{\mathbf{x}}-\hat{\mathbf{x}}\hat{\mathbf{z}}\right) F_0$.
 
 $$
-\mathbf{F}=\hat{\mathbf{t}}\hat{\mathbf{x}} F_0 \cos\left(\mathbf{k­}\cdot\mathbf{x}\right)+\hat{\mathbf{t}}\hat{\mathbf{x}} F_0\hat{\mathbf{t}}\hat{\mathbf{x}}\hat{\mathbf{y}}\hat{\mathbf{z}}\sin\left(\mathbf{k­}\cdot\mathbf{x}\right)
+\mathbf{F}=\left(\hat{\mathbf{t}}\hat{\mathbf{x}}-\hat{\mathbf{x}}\hat{\mathbf{z}}\right) F_0 \cos\left(\mathbf{k­}\cdot\mathbf{x}\right)+\left(\hat{\mathbf{t}}\hat{\mathbf{x}}-\hat{\mathbf{x}}\hat{\mathbf{z}}\right) F_0\hat{\mathbf{t}}\hat{\mathbf{x}}\hat{\mathbf{y}}\hat{\mathbf{z}}\sin\left(\mathbf{k­}\cdot\mathbf{x}\right)
 $$
 
 $$
-\mathbf{F}=\hat{\mathbf{t}}\hat{\mathbf{x}} F_0 \cos\left(\mathbf{k­}\cdot\mathbf{x}\right)+F_0\hat{\mathbf{y}}\hat{\mathbf{z}}\sin\left(\mathbf{k­}\cdot\mathbf{x}\right)
+\mathbf{F}=\left(\hat{\mathbf{t}}\hat{\mathbf{x}}-\hat{\mathbf{x}}\hat{\mathbf{z}}\right) F_0 \cos\left(\mathbf{k­}\cdot\mathbf{x}\right)
++
+F_0\left(\hat{\mathbf{y}}\hat{\mathbf{z}}-\hat{\mathbf{t}}\hat{\mathbf{y}}\right)\sin\left(\mathbf{k­}\cdot\mathbf{x}\right)
 $$
+
+This wave can be written as the combination of an electric and magnetic helical wave.
+
+$$
+\mathbf{F}=
+F_0
+\left(
+\hat{\mathbf{t}}+
+\hat{\mathbf{z}}
+\right)
+\left(
+\hat{\mathbf{x}}
+\cos\left(\mathbf{k}\cdot\mathbf{x}\right)-
+\hat{\mathbf{y}}
+\sin\left(\mathbf{k}\cdot\mathbf{x}\right)
+\right)
+$$
+
+This finally simplifies.
+
+$$
+\mathbf{F}=
+F_0
+\sqrt{2}
+\hat{\mathbf{k}}
+\hat{\mathbf{x}}
+\exp\left(-\hat{\mathbf{x}}\hat{\mathbf{y}} \mathbf{k} \cdot \mathbf{x}\right)
+$$
+
+To recap: here, $\hat{\mathbf{x}}\hat{\mathbf{y}}$ is the plane completely orthogonal to the propagation of the light. $\mathbf{F}$ is in the direction of its propagation $\hat{\mathbf{k}}$ times the helix $\hat{\mathbf{x}}\exp\left(-\hat{\mathbf{x}}\hat{\mathbf{y}} \mathbf{k} \cdot \mathbf{x}\right)$.

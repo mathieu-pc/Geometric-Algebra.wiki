@@ -119,3 +119,42 @@ $$
 Where $A$ is some scalar constant re-normalizing $F_0$.
 
 To recap: here, $\hat{\mathbf{x}}\hat{\mathbf{y}}$ is the plane completely orthogonal to the propagation of the light. $\mathbf{F}$ is in the direction of its propagation $\mathbf{k}$ times the helix $\hat{\mathbf{x}}\exp\left(-\hat{\mathbf{x}}\hat{\mathbf{y}} \mathbf{k} \cdot \mathbf{x}\right)$.
+
+# Bivector Solutions
+
+In the pseudo-scalar solution section, we have derived how the pseudo-scalar gives a bivector solution. Inserting a bivector will simply lead to the same solution.
+
+# Plane Wave Solutions
+
+We have derived a helical solution to the electromagnetic wave equation.
+
+$$
+\mathbf{F}=
+A
+\mathbf{k}
+\hat{\mathbf{x}}
+\exp\left(-\hat{\mathbf{x}}\hat{\mathbf{y}} \mathbf{k} \cdot \mathbf{r}\right)
+$$
+
+The wave's secondary orientation oscillates from $\hat{\mathbf{x}}$ to $\hat{\mathbf{y}}$. This is the plane normal to its propagation direction. We can construct a wave whose secondary orientation does not change by superposition of two solutions with opposite helicity to construct a cosine.
+
+$$
+\mathbf{F}=
+A
+\mathbf{k}
+\hat{\mathbf{x}}
+\frac{\exp\left(-\hat{\mathbf{x}}\hat{\mathbf{y}} \mathbf{k} \cdot \mathbf{r}\right)
++
+\exp\left(+\hat{\mathbf{x}}\hat{\mathbf{y}} \mathbf{k} \cdot \mathbf{r}\right)
+}{2}
+$$
+
+Then, the sine components of each exponential, being anti-symmetric, cancel whereas the cosine components, being symmetric, interfere constructively. In fact, this is just a statement of the cosine definition when defined from the sum of exponentials.
+
+$$
+\mathbf{F}=
+A
+\mathbf{k}
+\hat{\mathbf{x}}
+\cos\left(\mathbf{k} \cdot \mathbf{r}\right)
+$$

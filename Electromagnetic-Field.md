@@ -161,7 +161,7 @@ $$
 Note that $\mathbf{F}$ is allowed to twist. For example, taking the trivector part, we can get something like the $yz$ plane component folding into the $xz$ plane.
 
 $$
-\partial_x \mathbf{B}_yz = \partial_y \mathbf{B}_xz
+\partial_x \mathbf{B}_{yz} = \partial_y \mathbf{B}_{xz}
 $$
 
 This allows field lines (lines where the field magnitude is equal) to curve.

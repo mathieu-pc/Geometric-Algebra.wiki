@@ -158,6 +158,14 @@ $$
 \nabla \mathbf{F}=\mathbf{j}
 $$
 
+Note that $\mathbf{F}$ is allowed to twist. For example, taking the trivector part, we can get something like the $yz$ plane component folding into the $xz$ plane.
+
+$$
+\partial_x \mathbf{B}_yz = \partial_y \mathbf{B}_xz
+$$
+
+This allows field lines (lines where the field magnitude is equal) to curve.
+
 We also define $\mathbf{F}$ as acting anti-symmetrically on $\mathbf{j}$ to give the force.
 
 $$

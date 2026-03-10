@@ -44,6 +44,8 @@ $$
 \mathbf{F}\mathbf{k}\mathbf{a} = 0
 $$
 
+Since we already have $\mathbf{k}^2=0$, we can expect $\mathbf{F}$ to have a $\mathbf{k}$ component. Since it is a bivector, it must be accompanied by a unit vector orthogonal to the temporal and spatial components of $\mathbf{k}$.
+
 
 # Scalar Solutions
 

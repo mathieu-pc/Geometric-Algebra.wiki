@@ -69,3 +69,42 @@ The same follows for symmetric and anti-symmetric products as they can be expres
 Consequently, geometric algebra equations are all rotation invariant (Lorentz invariant). So long as the involved quantities are actual physical quantities and not projections or other distortions, a geometric algebra equation will be true in all reference frames obtained from rotations or translations. For example, $\vec{\mathbf{E}}$ is actually $\mathbf{E}\hat{\mathbf{t}}$. Therefore, when rotating $\vec{\mathbf{E}}$, you aren't obtaining the rotation of the electric field but of the $\mathbf{E}\hat{\mathbf{t}}$ quantity.
 
 This makes the geometric algebra writing of equations that aren't Lorentz invariant tricky.
+
+## Angle Quantity Equivalence
+
+If $\mathbf{q}$ is some conserved quantity, then there is an equivalence between the spatial component of $\mathbf{q}$ in the direction of its space-time rotation and the angle of the space-time rotation $\theta$. Let us define the spatial part of $\mathbf{q}$, $\vec{\mathbf{q}}$, as the product of some spatial vector $\vec{\mathbf{u}}$ with its temporal component $q_t$.
+
+$$
+\vec{\mathbf{q}} = q_t \vec{\mathbf{u}}
+$$
+
+Then, if $\mathbf{q}$ is purely in the time $\hat{\mathbf{t}}$ direction such that $\mathbf{q}=q_t\hat{\mathbf{t}}$ then its space-time rotation will give a spatial component.
+
+$$
+R\left( \mathbf{q}  \right) = q_t\hat{\mathbf{t}}
+\cosh \theta
+\-
+q_t\hat{\mathbf{x}} \sinh \theta
+$$
+
+Of course, $q_t$ is also modified. We can account for this by assigning $q_t'$ as the temporal component of $\mathbf{q}$ after rotation.
+
+$$
+R\left( \mathbf{q}  \right) = q_t'\hat{\mathbf{t}}
+\-
+q_t' \hat{\mathbf{x}} \tanh \theta
+$$
+
+Then, for $u_x'$ the $\hat{\mathbf{x}}$ component of $\vec{\mathbf{u}}$ after rotation, we have $u_x' = \tanh \theta$. This quantity can thus be made to be equivalent to the angle of the rotation. The quantity most commonly associated to the space-time rotation angle is the velocity.
+
+$$
+\theta = \mathrm{arctanh} \beta
+$$
+
+This may now seem not so unique to velocity. However, if we assert that $\mathbf{q}$ is a conserved quantity, then $\vec{\mathbf{u}}$ is forcefully the velocity of its flow and then $\theta$ is always related to a velocity. For $\theta$ to avoid being related to a velocity, one would thus need to refer to a four-vector that is not conserved.
+
+Note that if we insert this velocity equivalence into the hyperbolic cosine, we recover the Lorentz factor.
+
+$$
+\cosh \mathrm{arctanh} \beta = \frac{1}{\sqrt{1-\beta^2}}
+$$

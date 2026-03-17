@@ -160,3 +160,35 @@ A
 \hat{\mathbf{x}}
 \cos\left(\mathbf{k} \cdot \mathbf{r}\right)
 $$
+
+
+# Space-time Rotations
+
+We can consider what happens a wave bivector is space-time rotated (boosted). This is the Doppler Shift.
+
+For a propagation vector $\mathbf{k}$, its rotated vector $\mathbf{k}'$ satisfy the wave equation conditions.
+
+<details>
+<summary> Derivation </summary>
+
+<p>$R(\mathbf{k}^2)=R(\mathbf{k})R(\mathbf{k})$</p>
+
+<p>$R(\mathbf{k}^2)=\mathbf{k}'^2$</p>
+
+<p>$0=\mathbf{k}'^2$</p>
+
+</details>
+
+## Co-aligned
+
+We consider a wave with orientation $\mathbf{k}=\hat{\mathbf{t}}+\hat{\mathbf{z}}$ and a rotation $\hat{\mathbf{t}}\hat{\mathbf{z}}$ with $\mathbf{k'}=R(\mathbf{k})$.
+
+$$
+\mathbf{k}' = \mathbf{k} \left(\cosh \theta - \sinh \theta \right)
+$$
+
+Using the [[Angle Equivalence|Rotation#angle-quantity-equivalence]], this can be expressed in the standard form of the Doppler Shift.
+
+$$
+\mathbf{k}' = \mathbf{k} \sqrt{\frac{1-\beta}{1+\beta}}
+$$

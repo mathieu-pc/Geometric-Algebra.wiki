@@ -1,17 +1,16 @@
-The charge has a continuity equation.
+The electric charge is conserved and thus has a continuity equation for its density $\rho$ and its flow $\vec{\mathbf{j}}$.
 
 $$
 \partial_t \rho + \vec{\nabla} \cdot \vec{\bf{j}}=0
 $$
 
+The flow can itself be expressed in terms of a velocity $\vec{\beta}$ and the charge density $\rho$.
+
 $$
 \vec{\bf{j}}\={\rho\vec{\beta}},\quad \vec{\beta} = \vec{\mathbf{v}} / c
 $$
 
-
-
-
-This continuity equation describes how for a given position the increase of charge density $\rho$ is given by the difference of flow $\vec{\bf{j}}$ into this position.
+The continuity equation describes how for a given position the increase of charge density $\rho$ is given by the difference of flow $\vec{\bf{j}}$ into this position.
 
 
 The charge $\rho$ and current $\vec{\bf{j}}$ are therefore regrouped into a single four-vector by assigning $\rho$ to the temporal component.

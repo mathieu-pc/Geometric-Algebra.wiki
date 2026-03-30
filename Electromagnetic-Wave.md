@@ -46,12 +46,15 @@ $$
 
 Since we already have $\mathbf{k}^2=0$, we can expect $\mathbf{F}$ to have a $\mathbf{k}$ component. Since it is a bivector, it must be accompanied by a unit vector orthogonal to the temporal and spatial components of $\mathbf{k}$.
 
+# Solutions
 
-# Scalar Solutions
+We consider different solutions depending on $\mathbf{a}$.
+
+## Scalar Solutions
 
 We can first consider the ensemble of solutions where $\mathbf{a}$ is a scalar ($a=\pm1$). This leads to an exponential growing either in space or time. This violates the other field equations and thus scalar solutions can be discarded.
 
-# Pseudo-Scalar Solutions
+## Pseudo-Scalar Solutions
 
 We can consider solutions with $\mathbf{a}=\hat{\mathbf{t}}\hat{\mathbf{x}}\hat{\mathbf{y}}\hat{\mathbf{z}}$.
 The pseudo scalar has $\mathbf{a}^2=-1$.
@@ -66,36 +69,38 @@ $$
 \mathbf{F}_0 \mathbf{k}=0
 $$
 
+Note that we already have $\mathbf{k}^2=0$. It is natural, then, to set $\mathbf{F}_0 = \mathbf{k} \mathbf{A}$ where $\mathbf{A}$ is some vector amplitude such that $\mathbf{k} \mathbf{A}$ is a bivector. This is achieved by having all elements of $\mathbf{A}$ be orthogonal to all elements of $\mathbf{k}$.
+
 We can set our reference frame such that the spatial orientation of $\mathbf{k}$ is $\hat{\mathbf{z}}$.
 
 $$
 \mathbf{F}_0 k\left(\pm\hat{\mathbf{t}}+\hat{\mathbf{z}}\right)=0
 $$
 
-- $\mathbf{F}_0$ can't admit $\hat{\mathbf{t}}\hat{\mathbf{z}}$ solutions because no other bivector can generate $\hat{\mathbf{t}}$ vectors when multiplied by $\mathbf{k}$.
-- $\mathbf{F}_0$ can't admit $\hat{\mathbf{x}}\hat{\mathbf{y}}$ solutions because no other bivector can generate $\hat{\mathbf{x}}\hat{\mathbf{y}}\hat{\mathbf{z}}$ tri-vectors when multiplied by $\mathbf{k}$.
-- $\hat{\mathbf{t}}\hat{\mathbf{x}}$ multiplied to $\mathbf{k}$ generates $\hat{\mathbf{x}}$ and $\hat{\mathbf{t}}\hat{\mathbf{x}}\hat{\mathbf{z}}$ vectors, necessitating a $\hat{\mathbf{x}}\hat{\mathbf{z}}$ component to generate the same multi-vectors.
-- Likewise for $\hat{\mathbf{t}}\hat{\mathbf{y}}$ and $\hat{\mathbf{y}}\hat{\mathbf{z}}$.
 
-For example, if we take $\mathbf{k}=k\left(\hat{\mathbf{t}}+\hat{\mathbf{z}}\right)$ and an initial field with a $\hat{\mathbf{t}}\hat{\mathbf{x}}$, it must have an equal $-\hat{\mathbf{x}}\hat{\mathbf{z}}$ component.
-
-We can input an initial $\mathbf{F}_0 = \left(\hat{\mathbf{t}}\hat{\mathbf{x}}-\hat{\mathbf{x}}\hat{\mathbf{z}}\right) F_0$.
+For example, if we take $\mathbf{k}=k\left(\hat{\mathbf{t}}+\hat{\mathbf{z}}\right)$, we can input an initial $\mathbf{F}_0 = Ak\left(\hat{\mathbf{t}}+\hat{\mathbf{z}}\right) \hat{\mathbf{x}}$.
 
 $$
-\mathbf{F}=\left(\hat{\mathbf{t}}\hat{\mathbf{x}}-\hat{\mathbf{x}}\hat{\mathbf{z}}\right) F_0 \cos\left(\mathbf{k­}\cdot\mathbf{r}\right)+\left(\hat{\mathbf{t}}\hat{\mathbf{x}}-\hat{\mathbf{x}}\hat{\mathbf{z}}\right) F_0\hat{\mathbf{t}}\hat{\mathbf{x}}\hat{\mathbf{y}}\hat{\mathbf{z}}\sin\left(\mathbf{k­}\cdot\mathbf{r}\right)
-$$
-
-$$
-\mathbf{F}=\left(\hat{\mathbf{t}}\hat{\mathbf{x}}-\hat{\mathbf{x}}\hat{\mathbf{z}}\right) F_0 \cos\left(\mathbf{k­}\cdot\mathbf{r}\right)
+\mathbf{F}=
+Ak
+\left(\hat{\mathbf{t}}\hat{\mathbf{x}}-\hat{\mathbf{x}}\hat{\mathbf{z}}\right) \cos\left(\mathbf{k­}\cdot\mathbf{r}\right)
 +
-F_0\left(\hat{\mathbf{y}}\hat{\mathbf{z}}-\hat{\mathbf{t}}\hat{\mathbf{y}}\right)\sin\left(\mathbf{k­}\cdot\mathbf{r}\right)
+Ak\left(\hat{\mathbf{t}}\hat{\mathbf{x}}-\hat{\mathbf{x}}\hat{\mathbf{z}}\right)
+\hat{\mathbf{t}}\hat{\mathbf{x}}\hat{\mathbf{y}}\hat{\mathbf{z}}\sin\left(\mathbf{k­}\cdot\mathbf{r}\right)
+$$
+
+$$
+\mathbf{F}=
+Ak\left(\hat{\mathbf{t}}\hat{\mathbf{x}}-\hat{\mathbf{x}}\hat{\mathbf{z}}\right) \cos\left(\mathbf{k­}\cdot\mathbf{r}\right)
++
+Ak\left(\hat{\mathbf{y}}\hat{\mathbf{z}}-\hat{\mathbf{t}}\hat{\mathbf{y}}\right)\sin\left(\mathbf{k­}\cdot\mathbf{r}\right)
 $$
 
 This wave can be written as the combination of an electric and magnetic helical wave.
 
 $$
 \mathbf{F}=
-F_0
+Ak
 \left(
 \hat{\mathbf{t}}+
 \hat{\mathbf{z}}
@@ -118,11 +123,9 @@ A
 \exp\left(-\hat{\mathbf{x}}\hat{\mathbf{y}} \mathbf{k} \cdot \mathbf{r}\right)
 $$
 
-Where $A$ is some scalar constant re-normalizing $F_0$.
-
 To recap: here, $\hat{\mathbf{x}}\hat{\mathbf{y}}$ is the plane completely orthogonal to the propagation of the light. $\mathbf{F}$ is in the direction of its propagation $\mathbf{k}$ times the helix $\hat{\mathbf{x}}\exp\left(-\hat{\mathbf{x}}\hat{\mathbf{y}} \mathbf{k} \cdot \mathbf{x}\right)$.
 
-# Bivector Solutions
+## Bivector Solutions
 
 In the pseudo-scalar solution section, we have derived how the pseudo-scalar gives a bivector solution. Inserting a bivector will simply lead to the same solution.
 

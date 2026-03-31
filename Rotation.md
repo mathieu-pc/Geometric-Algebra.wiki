@@ -1,5 +1,45 @@
 In [[Exponential of a Multivector]], the exponentiation of a multivector was introduced. This allows the expression of rotations through GA objects.
 
+Let $\mathbf{u}$ be a vector in the $\hat{\mathbf{x}}\hat{\mathbf{y}}$ plane.
+
+$$
+\mathbf{\hat{u}} =
+u_x \mathbf{\hat{x}} + u_y \mathbf{\hat{y}},
+\quad \mathrm{For\ any\ combination\ of\ }u_x\mathrm{\ and\ }u_y.
+$$
+
+Then, $\mathbf{\hat{u}} \hat{\mathbf{x}}\hat{\mathbf{y}}$ is orthogonal to $\mathbf{u}$.
+
+<details>
+<summary> Proof </summary>
+
+<p> $\mathbf{u}\hat{\mathbf{x}}\hat{\mathbf{y}}\mathbf{u}=\left(u_x \mathbf{\hat{x}} + u_y \mathbf{\hat{y}}\right)\hat{\mathbf{x}}\hat{\mathbf{y}}\left(u_x \mathbf{\hat{x}} + u_y \mathbf{\hat{y}}\right)$ </p>
+
+
+<p> $\mathbf{u}\hat{\mathbf{x}}\hat{\mathbf{y}}\mathbf{u}=\left(u_x \mathbf{\hat{y}} - u_y \mathbf{\hat{x}}\right)\left(u_x \mathbf{\hat{x}} + u_y \mathbf{\hat{y}}\right)$ </p>
+
+<p> $\mathbf{u}\hat{\mathbf{x}}\hat{\mathbf{y}}\mathbf{u}=-u_x^2 \mathbf{\hat{x}}\mathbf{\hat{y}} - u_y^2 \mathbf{\hat{x}}\mathbf{\hat{y}}+ u_x u_y - u_y u_x$ </p>
+
+<p> $\mathbf{u}\hat{\mathbf{x}}\hat{\mathbf{y}}\mathbf{u}=-u_x^2 \mathbf{\hat{x}}\mathbf{\hat{y}} - u_y^2 \mathbf{\hat{x}}\mathbf{\hat{y}}$ </p>
+
+Since the product is entirely a bivector, it is orthogonal.
+
+</details>
+
+Rotation is the transformation which preserves the magnitude of $\mathbf{u}$ while gradually changing its orientation. An infinitesimal rotation can then be expressed linearly as the rate of change of $\mathbf{u}$ over $\theta$ being the orthogonal vector $\mathbf{u}\hat{\mathbf{x}}\hat{\mathbf{y}}$.
+
+$$
+\mathbf{u}' = \mathbf{u}\hat{\mathbf{x}}\hat{\mathbf{y}}
+$$
+
+This is a linear first order differential equation. Its solution is the exponential.
+
+$$
+\mathbf{u}(\theta) = 
+\mathbf{u}_0 \exp \left( \hat{\mathbf{x}}\hat{\mathbf{y}} \theta \right)
+$$
+
+
 In Euclidean geometry, using the metric $M=I$, the ensemble of unit vectors $\hat{\mathbf{u}}$ in the $\hat{\mathbf{x}}\hat{\mathbf{y}}$ plane can be described through a cosine component and an orthogonal sine component by introducing a $\theta$ parameter and maintaining $\hat{\mathbf{u}}^2=1$.
 
 $$

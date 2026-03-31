@@ -15,6 +15,7 @@ The square of a vector can only give one of three things:
 1. an independent vector
 2. the vector itself scaled by a scalar
 3. a scalar
+
 Let us go over each case. The first case is a violation of isotropy.
 The second case leads to an immediate contradiction.
 

@@ -147,9 +147,19 @@ $$
 \mathbf{x}\mathbf{a} = ...
 $$
 
+This product has a commutative and anti-commutative component. The commuting part corresponds to the component of $\mathbf{a}$ which is parallel to $\mathbf{x}$. An orthogonal vector can be understood as a vector with no parallel component. We can remove the commuting component and preserve only the anti-commuting part by moving to the anti-symmetric component.
+
+$$
+\mathbf{x}\wedge\mathbf{a} = \frac{\mathbf{x}\mathbf{a}-\mathbf{a}\mathbf{x}}{2}
+$$
+
+Since this new quantity anti-commutes and has a component $\mathbf{x}$, we can multiply by $\mathbf{x}$ to recover the original part of $\mathbf{a}$ which was perpendicular.
+
 $$
 \mathbf{y} = \mathbf{x} \left( \mathbf{x}\wedge\mathbf{a}\right)
 $$
+
+We can double check that this is indeed correct by verifying the scalar product.
 
 $$
 \mathbf{y} = \mathbf{x} \frac{\mathbf{x}\mathbf{a} - \mathbf{a}\mathbf{x}}{2} 

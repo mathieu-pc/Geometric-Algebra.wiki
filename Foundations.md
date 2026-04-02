@@ -53,40 +53,121 @@ $$
 \hat{\mathbf{x}} = \mathbf{x}/x
 $$
 
+# Parallel Vectors
+
+Vectors $\mathbf{x},\mathbf{y}$ are parallel if there exists a scalar $s$ such that $s\mathbf{x}=\mathbf{y}$.
+Parallel vectors are noted $\mathbf{x} \parallel \mathbf{y}$. Vectors that aren't parallel are noted $\mathbf{x} \nparallel \mathbf{y}$.
+
+Under the product, one parallel vector can be scaled to another. Their product can then be computed as the square of a single vector.
+
+$$
+\mathbf{x}\mathbf{y} = \mathbf{x}s\mathbf{x} \quad \mathrm{if\ } \mathbf{y}=s\mathbf{x} \rightarrow \mathbf{x} \parallel \mathbf{y}
+$$
+
+
+$$
+\mathbf{x}\mathbf{y} = s\mathbf{x}\mathbf{x}
+$$
+
+$$
+\mathbf{x}\mathbf{y} = s\mathbf{x}^2
+$$
+
+
 # Anti-Commutativity
-
-Now let us assume that there exists independent dimensions. This can be expressed in terms of optimization.
-Let us say we have a vector $\mathbf{u}$ we try to represent using our known vector $\hat{\mathbf{x}}$ by scaling with a scalar $u_x$.
-
-Essentially, we are trying to find the scalar the minimizes
+We have so far only found the rules for the product between parallel vectors. Let us consider $\mathbf{x}\nparallel \mathbf{y}$. Then, let us construct $\mathbf{u}=\mathbf{x}+\mathbf{y}$. The square of this new vector must obey the contraction property. If we expand its product, we get
 
 $$
-\left|\left(\mathbf{u} - u_x\hat{\mathbf{x}}\right)^2\right| = \chi^2
-$$
-
-If no scalar $u_x$ gives $\chi^2=0$, then $\mathbf{u}$ is not wholly aligned with $\hat{\mathbf{x}}$. If the best solution is $u_x = 0$, then $\mathbf{u}$ is orthogonal.
-
-Let us consider $\hat{\mathbf{y}}$ an orthogonal unit vector to $\hat{\mathbf{x}}$. Then, let us construct $\mathbf{u}=\hat{\mathbf{x}}+\hat{\mathbf{y}}$. The square of this new vector must obey the contraction property. If we expand its product, we get
-
-$$
-\mathbf{u}^2 = \left(\hat{\mathbf{x}} + \hat{\mathbf{y}}\right)^2
+\mathbf{u}^2 = \left(\mathbf{x} + \mathbf{y}\right)^2
 $$
 
 $$
-\mathbf{u}^2 = \hat{\mathbf{x}}^2 +\hat{\mathbf{x}}\hat{\mathbf{y}} + \hat{\mathbf{y}}\hat{\mathbf{x}} + \hat{\mathbf{y}}^2
+\mathbf{u}^2 = \mathbf{x}^2 + \mathbf{x}\mathbf{y} + \mathbf{y}\mathbf{x} + \mathbf{y}^2
 $$
 
-We already know that $\hat{\mathbf{x}}^2$ and $\hat{\mathbf{y}}^2$ are scalars. It follows that $\hat{\mathbf{x}}\hat{\mathbf{y}} + \hat{\mathbf{y}}\hat{\mathbf{x}}$ is a scalar.
+We already know that $\mathbf{x}^2$ and $\mathbf{y}^2$ are scalars. It follows that $\mathbf{x}\mathbf{y} + \mathbf{y}\mathbf{x}$ is a scalar.
 
-This is possible if $\hat{\mathbf{x}}\hat{\mathbf{y}}$ anti commutes ($\hat{\mathbf{x}}\hat{\mathbf{y}}=-\hat{\mathbf{y}}\hat{\mathbf{x}})$ or if both $\hat{\mathbf{x}}\hat{\mathbf{y}}$ and $\hat{\mathbf{y}}\hat{\mathbf{x}}$ are scalars.
+This is possible if $\mathbf{x}\mathbf{y}$ anti commutes ($\mathbf{x}\mathbf{y}=-\mathbf{y}\mathbf{x})$, if both $\mathbf{x}\mathbf{y}$ and $\mathbf{y}\mathbf{x}$ are scalars, or if $\mathbf{x}\mathbf{y}$ is the sum of a scalar and an anti-commuting quantity.
 
-We can apply $\hat{\mathbf{x}}$ on the left side of $\hat{\mathbf{x}}\hat{\mathbf{y}}$ to obtain $\hat{\mathbf{y}}$.
+We can apply $\mathbf{x}$ on the left side of $\mathbf{x}\mathbf{y}$ to obtain $\mathbf{y}$.
 
 $$
-\hat{\mathbf{x}}\hat{\mathbf{x}}\hat{\mathbf{y}}= \pm \hat{\mathbf{y}}
+\mathbf{x}\mathbf{x}\mathbf{y}= \mathbf{x}^2 \mathbf{y}
 $$
 
-However, we stated that $\hat{\mathbf{y}}$ is orthogonal to $\hat{\mathbf{x}}$ and thus no scalar multiplication of $\hat{\mathbf{x}}$ can yield it. It follows that the product of two orthogonal vectors is not a scalar. Consequently, their product, or their bivector, anti-commutes.
+Let us suppose that $\mathbf{x}\mathbf{y}=s$ where $s$ is a scalar. 
+
+$$
+\mathbf{x}s = \mathbf{x}^2 \mathbf{y}
+$$
+
+Note that $\mathbf{x}^2$ contracts. However, $\mathbf{x}$ and $\mathbf{y}$ aren't parallel. It follows that $\mathbf{x}\mathbf{y}$ is not a scalar.
+
+# Product Symmetry
+
+Parallel vectors have a commuting product.
+
+$$
+\mathbf{x}\mathbf{y} = \mathbf{y}\mathbf{x} \quad \forall \mathbf{x}\parallel \mathbf{y}
+$$
+
+Let us define the symmetric product
+
+$$
+\mathbf{x}\cdot \mathbf{y} = 
+\frac{
+\mathbf{x}\mathbf{y}
++
+\mathbf{y}\mathbf{x}
+}
+{2}
+$$
+
+Let us define the anti-symmetric product
+
+$$
+\mathbf{x}\wedge \mathbf{y} = 
+\frac{
+\mathbf{x}\mathbf{y}
+\-
+\mathbf{y}\mathbf{x}
+}
+{2}
+$$
+
+# Vector Orthogonality
+
+Vectors $\mathbf{x}$ and $\mathbf{y}$ are orthogonal and noted $\mathbf{x}\perp \mathbf{y}$ if their symmetric is null.
+
+An orthogonal vector $\mathbf{y}$ can be constructed from an initial vector $\mathbf{x}$ and a vector not parallel to it $\mathbf{a}$.
+
+$$
+\mathbf{y} = \mathbf{x} \left( \mathbf{x}\wedge\mathbf{a}\right)
+$$
+
+$$
+\mathbf{y} = \mathbf{x} \frac{\mathbf{x}\mathbf{a} - \mathbf{a}\mathbf{x}}{2} 
+$$
+
+
+$$
+\mathbf{y} = \frac{\mathbf{a} - \mathbf{x}\mathbf{a}\mathbf{x}}{2} 
+$$
+
+$$
+\mathbf{x}\cdot\mathbf{y} = \frac{ \mathbf{x}\mathbf{a} - \mathbf{x}\mathbf{x}\mathbf{a}\mathbf{x} + \mathbf{a}\mathbf{x} - \mathbf{x}\mathbf{a}\mathbf{x}\mathbf{x} }{4} 
+$$
+
+$$
+\mathbf{x}\cdot\mathbf{y} = \frac{ \mathbf{x}\mathbf{a} - \mathbf{a}\mathbf{x} + \mathbf{a}\mathbf{x} - \mathbf{x}\mathbf{a}}{4} 
+$$
+
+
+$$
+\mathbf{x}\cdot\mathbf{y} = 0 
+$$
+
+The product of a vector and an orthogonal vector is then definitionally anti-commutative.
 
 # Euclidean Metric
 

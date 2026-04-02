@@ -141,6 +141,12 @@ Vectors $\mathbf{x}$ and $\mathbf{y}$ are orthogonal and noted $\mathbf{x}\perp 
 
 An orthogonal vector $\mathbf{y}$ can be constructed from an initial vector $\mathbf{x}$ and a vector not parallel to it $\mathbf{a}$.
 
+First, let's take the product between $\mathbf{x}$ and $\mathbf{a}$.
+
+$$
+\mathbf{x}\mathbf{a} = ...
+$$
+
 $$
 \mathbf{y} = \mathbf{x} \left( \mathbf{x}\wedge\mathbf{a}\right)
 $$
@@ -151,15 +157,15 @@ $$
 
 
 $$
-\mathbf{y} = \frac{\mathbf{a} - \mathbf{x}\mathbf{a}\mathbf{x}}{2} 
+\mathbf{y} = \frac{ \mathbf{x}^2\mathbf{a} - \mathbf{x}\mathbf{a}\mathbf{x}}{2} 
 $$
 
 $$
-\mathbf{x}\cdot\mathbf{y} = \frac{ \mathbf{x}\mathbf{a} - \mathbf{x}\mathbf{x}\mathbf{a}\mathbf{x} + \mathbf{a}\mathbf{x} - \mathbf{x}\mathbf{a}\mathbf{x}\mathbf{x} }{4} 
+\mathbf{x}\cdot\mathbf{y} = \frac{ \mathbf{x}\mathbf{x}^2\mathbf{a} - \mathbf{x}\mathbf{x}\mathbf{a}\mathbf{x} + \mathbf{x}^2\mathbf{a}\mathbf{x} - \mathbf{x}\mathbf{a}\mathbf{x}\mathbf{x} }{4} 
 $$
 
 $$
-\mathbf{x}\cdot\mathbf{y} = \frac{ \mathbf{x}\mathbf{a} - \mathbf{a}\mathbf{x} + \mathbf{a}\mathbf{x} - \mathbf{x}\mathbf{a}}{4} 
+\mathbf{x}\cdot\mathbf{y} = \mathbf{x}^2\frac{ \mathbf{x}\mathbf{a} - \mathbf{a}\mathbf{x} + \mathbf{a}\mathbf{x} - \mathbf{x}\mathbf{a}}{4} 
 $$
 
 
@@ -168,6 +174,10 @@ $$
 $$
 
 The product of a vector and an orthogonal vector is then definitionally anti-commutative.
+
+$$
+\mathbf{x}\mathbf{y} = - \mathbf{y}\mathbf{x} \quad \forall \mathbf{x} \perp \mathbf{y}
+$$
 
 # Euclidean Metric
 

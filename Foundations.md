@@ -1,8 +1,8 @@
-Here, I try to lay the fundamental arguments for the geometric product as an extension of an isotropic vector space.
+Here, I try to lay the fundamental arguments for the geometric product as an extension of a vector space $\mathbb{V}$ over the scalar body $\mathbb{S}$ given contraction of the square of the a vector.
 
 # Contraction
 
-Let us assume we have an isotropic vector space. Isotropic can here be understood as meaning that no vector is special. We can then try to understand the product of two vectors.
+Let us assume we have an isotropic vector space. Isotropic can here be understood as meaning that no vector is special in relation with one another. We can then try to understand the product of two vectors.
 First, let us start by the product of a vector by itself.
 
 $$
@@ -29,7 +29,7 @@ $$
 
 Since $\mathbf{x}$ is a vector and $a$ a scalar, our assumption on the vector product by itself was wrong.
 
-Then, we can associate the vector product by itself to a quantity $\alpha$ times some scalar $x$ squared.
+Then, we can associate the vector product by itself to a scalar quantity.
 
 $$
 \mathbf{x}^2 = \pm x^2
@@ -37,7 +37,13 @@ $$
 
 We will refer to this property as contraction.
 
-Contraction: the square of a vector is a scalar.
+Contraction: an operation which for $\mathbb{V}$ over $\mathbb{S}$ projects arguments in $\mathbb{V}$ to $\mathbb{S}$.
+
+The square of a vector contracts.
+
+$$
+\mathbf{x}^2 \in \mathbb{S} \quad\forall \mathbf{x} \in \mathbb{V}
+$$
 
 # Unit Vectors
 
@@ -71,6 +77,12 @@ $$
 
 $$
 \mathbf{x}\mathbf{y} = s\mathbf{x}^2
+$$
+
+It follows that parallel vectors contract.
+
+$$
+\mathbf{x}\mathbf{y}\in \mathbb{S} \quad\forall \mathbf{x} \parallel \mathbf{y} \in \mathbb{V}
 $$
 
 

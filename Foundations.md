@@ -1,8 +1,8 @@
-Here, I try to lay the fundamental arguments for the geometric product as an extension of a vector space $\mathbb{V}$ over the scalar body $\mathbb{S}$ given contraction of the square of the a vector.
+Here, I try to lay the fundamental arguments for the geometric product as an extension of a vector space $\mathbb{V}$ over the scalar body $\mathbb{S}$ given contraction of the square of a vector.
 
 # Contraction
 
-Let us assume we have an isotropic vector space. Isotropic can here be understood as meaning that no vector is special in relation with one another. We can then try to understand the product of two vectors.
+Let us assume we have an isotropic vector space. Isotropic can here be understood as meaning that no vector is special in relation with another except itself. We can then try to understand the product of two vectors.
 First, let us start by the product of a vector by itself.
 
 $$

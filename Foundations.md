@@ -1,9 +1,28 @@
 Here, I try to lay the fundamental arguments for the geometric product as an extension of a vector space $\mathbb{V}$ over the scalar body $\mathbb{S}$ given contraction of the square of a vector.
 
-# Contraction
+We define $\mathbb{B}\equiv\mathbb{V}\cap\mathbb{S}$.
 
-Let us assume we have an isotropic vector space. Isotropic can here be understood as meaning that no vector is special in relation with another except itself. We can then try to understand the product of two vectors.
-First, let us start by the product of a vector by itself.
+# Parallel Vectors
+
+Vectors $\mathbf{x},\mathbf{y}$ are parallel if there exists a scalar $s$ such that $s\mathbf{x}=\mathbf{y}$.
+Parallel vectors are noted $\mathbf{x} \parallel \mathbf{y}$. Vectors that aren't parallel are noted $\mathbf{x} \nparallel \mathbf{y}$.
+
+# Isotropy
+
+Let $\mathbb{V}_p$ be a subset of parallel vectors. Then let us consider the subset $\mathbb{B}_p=\mathbb{V}_p \cap \mathbb{S}$.
+A binary operation $f:\mathbb{B}\times\mathbb{B} \rightarrow \mathbb{B}$ is called isotropic if $f:\mathbb{B}_p\times\mathbb{B}_p\rightarrow \mathbb{B}_p$ for all $\mathbb{V}_p$.
+
+This can be understood as "an isotropic operation is one which can't involve any vector other than its input." For example, multiplication between reals is isotropic as all real numbers are parallel. Multiplication between functions $f(x)$ is not isotropic because $x\times x =x^2$ and $x\nparallel x^2$.
+
+Addition between vectors in a vector space in definitionally isotropic.
+
+# The Isotropic Vector Product
+
+We will try to define an isotropic product between vectors.
+
+## Contraction
+
+We can first try to understand the product of two vectors. This is the simplest case. First, let us start by the product of a vector by itself.
 
 $$
 \mathbf{x}
@@ -59,10 +78,7 @@ $$
 \hat{\mathbf{x}} = \mathbf{x}/x
 $$
 
-# Parallel Vectors
-
-Vectors $\mathbf{x},\mathbf{y}$ are parallel if there exists a scalar $s$ such that $s\mathbf{x}=\mathbf{y}$.
-Parallel vectors are noted $\mathbf{x} \parallel \mathbf{y}$. Vectors that aren't parallel are noted $\mathbf{x} \nparallel \mathbf{y}$.
+# Isotropic Product of Parallel Vectors
 
 Under the product, one parallel vector can be scaled to another. Their product can then be computed as the square of a single vector.
 

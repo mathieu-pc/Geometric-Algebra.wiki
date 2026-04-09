@@ -20,9 +20,9 @@ Addition between vectors in a vector space is definitionally isotropic.
 
 We will try to define an isotropic product between vectors.
 
-## Contraction
+## Contraction of the Square
 
-We can first try to understand the product of two vectors. This is the simplest case. First, let us start by the product of a vector by itself.
+We can first try to understand the product of a vector by itself. This is the simplest case.
 
 $$
 \mathbf{x}
@@ -30,23 +30,17 @@ $$
 =?
 $$
 
-The square of a vector can only give one of three things:
-1. an independent vector
-2. the vector itself scaled by a scalar
-3. a scalar
-
-Let us go over each case. The first case is a violation of isotropy.
-The second case leads to an immediate contradiction.
+Since we have defined our product as isotropic, the result of this product is either a scalar or a parallel vector. This second case leads to an immediate contradiction if $\mathbb{V}\notin \mathbb{S}$.
 
 $$
-\mathbf{x}\mathbf{x} = a\mathbf{x}
+\mathbf{x}\mathbf{x} = s\mathbf{x}
 $$
 
 $$
-\mathbf{x} = a \quad \mathrm{Contradiction!}
+\mathbf{x} = s \quad \mathrm{Contradiction!}
 $$
 
-Since $\mathbf{x}$ is a vector and $a$ a scalar, our assumption on the vector product by itself was wrong.
+Since $\mathbf{x}$ is a vector and $s$ a scalar, our assumption on the vector product by itself was wrong.
 
 Then, we can associate the vector product by itself to a scalar quantity.
 
@@ -64,23 +58,9 @@ $$
 \mathbf{x}^2 \in \mathbb{S} \quad\forall \mathbf{x} \in \mathbb{V}
 $$
 
-# Unit Vectors
+## Contraction of the Product of Parallel Vectors
 
-We can define a unit vector which will give $\pm 1$ when its product by itself is taken.
-
-$$
-\hat{\mathbf{x}}^2 \equiv \pm 1
-$$
-
-A unit vector can be obtained by scaling any vector.
-
-$$
-\hat{\mathbf{x}} = \mathbf{x}/x
-$$
-
-# Isotropic Product of Parallel Vectors
-
-Under the product, one parallel vector can be scaled to another. Their product can then be computed as the square of a single vector.
+Under an isotropic product, one parallel vector can be scaled to another. Their product can then be computed as the square of a single vector.
 
 $$
 \mathbf{x}\mathbf{y} = \mathbf{x}s\mathbf{x} \quad \mathrm{if\ } \mathbf{y}=s\mathbf{x} \rightarrow \mathbf{x} \parallel \mathbf{y}
@@ -102,7 +82,7 @@ $$
 $$
 
 
-# Anti-Commutativity
+## Anti-Commutativity
 We have so far only found the rules for the product between parallel vectors. Let us consider $\mathbf{x}\nparallel \mathbf{y}$. Then, let us construct $\mathbf{u}=\mathbf{x}+\mathbf{y}$. The square of this new vector must obey the contraction property. If we expand its product, we get
 
 $$
@@ -113,7 +93,7 @@ $$
 \mathbf{u}^2 = \mathbf{x}^2 + \mathbf{x}\mathbf{y} + \mathbf{y}\mathbf{x} + \mathbf{y}^2
 $$
 
-We already know that $\mathbf{x}^2$ and $\mathbf{y}^2$ are scalars. It follows that $\mathbf{x}\mathbf{y} + \mathbf{y}\mathbf{x}$ is a scalar.
+We already know that $\mathbf{u}^2,\ \mathbf{x}^2$ and $\mathbf{y}^2$ are scalars. It follows that $\mathbf{x}\mathbf{y} + \mathbf{y}\mathbf{x}$ is a scalar.
 
 This is possible if $\mathbf{x}\mathbf{y}$ anti commutes ($\mathbf{x}\mathbf{y}=-\mathbf{y}\mathbf{x})$, if both $\mathbf{x}\mathbf{y}$ and $\mathbf{y}\mathbf{x}$ are scalars, or if $\mathbf{x}\mathbf{y}$ is the sum of a scalar and an anti-commuting quantity.
 
@@ -131,7 +111,7 @@ $$
 
 Note that $\mathbf{x}^2$ contracts. However, $\mathbf{x}$ and $\mathbf{y}$ aren't parallel. It follows that $\mathbf{x}\mathbf{y}$ is not a scalar.
 
-# Product Symmetry
+## Product Symmetry
 
 Parallel vectors have a commuting product.
 
@@ -163,7 +143,7 @@ $$
 {2}
 $$
 
-# Vector Orthogonality
+## Vector Orthogonality
 
 Vectors $\mathbf{x}$ and $\mathbf{y}$ are orthogonal and noted $\mathbf{x}\perp \mathbf{y}$ if their symmetric is null.
 
@@ -215,6 +195,20 @@ The product of a vector and an orthogonal vector is then definitionally anti-com
 
 $$
 \mathbf{x}\mathbf{y} = - \mathbf{y}\mathbf{x} \quad \forall \mathbf{x} \perp \mathbf{y}
+$$
+
+# Unit Vectors
+
+We can define a unit vector which will give $\pm 1$ when its product by itself is taken.
+
+$$
+\hat{\mathbf{x}}^2 \equiv \pm 1
+$$
+
+A unit vector can be obtained by scaling any vector.
+
+$$
+\hat{\mathbf{x}} = \mathbf{x}/x
 $$
 
 # Euclidean Metric

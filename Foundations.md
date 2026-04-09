@@ -14,7 +14,7 @@ A binary operation $f:\mathbb{B}\times\mathbb{B} \rightarrow \mathbb{B}$ is call
 
 This can be understood as "an isotropic operation is one which can't involve any vector other than its input." For example, multiplication between reals is isotropic as all real numbers are parallel. Multiplication between functions $f(x)$ is not isotropic because $x\times x =x^2$ and $x\nparallel x^2$.
 
-Addition between vectors in a vector space in definitionally isotropic.
+Addition between vectors in a vector space is definitionally isotropic.
 
 # The Isotropic Vector Product
 

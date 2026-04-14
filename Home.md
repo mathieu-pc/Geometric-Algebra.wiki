@@ -69,3 +69,11 @@ Then, we have the choice to either set the temporal unit square as negative or p
 $$
 p= \vec{F}\cdot\vec{v}
 $$
+
+# Useful Identities
+
+These are true for both $\pm (-1, 1, 1, 1)$ metrics.
+- $\hat{\mathbf{x}}^2=\hat{\mathbf{y}}^2=\hat{\mathbf{z}}^2=-\hat{\mathbf{t}}^2=-(\hat{\mathbf{x}}\hat{\mathbf{y}}\hat{\mathbf{z}})^2=(\hat{\mathbf{t}}\hat{\mathbf{x}}\hat{\mathbf{y}})^2$
+- $(\hat{\mathbf{x}}\hat{\mathbf{y}})^2=-1$
+- $(\hat{\mathbf{t}}\hat{\mathbf{x}})^2=1$
+- $(\hat{\mathbf{t}}\hat{\mathbf{x}}\hat{\mathbf{y}}\hat{\mathbf{z}})^2=-1$

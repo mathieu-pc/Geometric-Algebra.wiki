@@ -1,3 +1,7 @@
+## Recommended Reading
+- [[Rotation]]
+-----
+
 We can integrate operators into our geometric algebra. A prominent operator in physics is the vector derivative $\nabla$ and $\vec{\nabla}$ for its spatial counterpart.
 
 $$
@@ -7,6 +11,9 @@ $$
 $$
 \vec{\nabla} \equiv \hat{\mathbf{x}} \partial_x + \hat{\mathbf{y}} \partial_t + \hat{\mathbf{z}} \partial_z
 $$
+
+
+# Operators applied to the Symmetric and Antisymmetric Products
 
 In physics, many equations apply the vector derivative through the scalar product.
 

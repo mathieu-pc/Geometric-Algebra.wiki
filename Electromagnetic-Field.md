@@ -172,3 +172,29 @@ $$
 $$
 
 The anti-symmetry can be interpreted as arising from the action-reaction principal, with all forces being met by an equal opposite. This is also a statement of the conservation of momentum.
+
+## The Charge as the Source of the Electromagnetic Field
+
+We want to compute a field $\mathbf{F}$ with a vector source $\mathbf{j}$. We want this field to be analogous to a conserved vector field, but since its source is a vector, it will be a bivector. What is the form of a conservation law when adapted for a bivector?
+
+The vector $\mathbf{j}$ can be expressed as the rotation $R$ of a static charge ${\rho_0 \hat{\mathbf{t}}}$ if itself obeys a conservation law.
+
+$$
+\mathbf{j}=\rho_0 R( \hat{\mathbf{t}})
+$$
+
+Let us consider the referential frame where the charge is at rest. Then, we can say that this rest charge corresponds to the source of a conserved spatial vector quantity $\vec{\mathbf{E}}$.
+
+$$
+\nabla \vec{\mathbf{E}} \hat{\mathbf{t}} = \rho_0 \hat{\mathbf{t}}
+$$
+
+We can regroup $\mathbf{E}=\vec{\mathbf{E}}\hat{\mathbf{t}}$ and rotate, noting $\mathbf{F}=R(\mathbf{E})$ to obtain the electromagnetic field equation.
+
+$$
+\nabla \mathbf{F} = \mathbf{j}
+$$
+
+This is still a little mysterious. It is not evident immediately why we would construct a bivector field from the conservation law of a vector vector. What is the physical meaning of doing this?
+
+I think this can be interpreted as a way to extend the typical conservation law to a bivector field. We take a vector $\mathbf{j}$ we know to be the source of some field. However, we are unsure how to express this mathematically. The trick is then to simplify the task. Thus, we find a referential frame where $\mathbf{j}$ is oriented purely in $\hat{\mathbf{t}}$ direction. This is possible because $\mathbf{j}$ itself is conserved. With $\mathbf{j}$ in only the $\hat{\mathbf{t}}$ direction, we can factor $\hat{\mathbf{t}}$ and write the bivector field equation as the conservation law of a vector field. Rotating back into the original referential frame rewards us with the generalized bivector field equation!

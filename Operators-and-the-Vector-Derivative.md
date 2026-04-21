@@ -44,3 +44,11 @@ $$
 \partial_x E_y \left(\hat{\mathbf{x}} \wedge \hat{\mathbf{y}}\right) + 
 \partial_x E_z \left(\hat{\mathbf{x}} \wedge \hat{\mathbf{z}}\right)
 $$
+
+# Rotation
+
+Because the vector derivative transforms the same as the coordinate system $\mathbf{x}$, it does not change under rotation.
+
+$$
+R(\nabla)=\nabla
+$$

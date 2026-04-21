@@ -1,3 +1,9 @@
+### Recommended reading
+- [[Exponential of a Multivector]]
+- [[Rotation]]
+- [[Operators and the Vector Derivative]]
+---
+
 The electric charge is conserved and thus has a continuity equation for its density $\rho$ and its flow $\vec{\mathbf{j}}$.
 
 $$

@@ -179,6 +179,52 @@ $$
 
 The anti-symmetry can be interpreted as arising from the action-reaction principal, with all forces being met by an equal opposite. This is also a statement of the conservation of momentum.
 
+## Spacetime Rotation of the Electromagnetic Field
+
+For a $\hat{\mathbf{t}}\hat{\mathbf{x}}\theta$ rotation, we have
+
+$$
+R(F_{tx}\hat{\mathbf{t}} \hat{\mathbf{x}}) = F_tx
+$$
+
+This is because bivectors do not rotate themselves.
+
+$$
+R(F_{ty}\hat{\mathbf{t}} \hat{\mathbf{y}}) = F_{ty} R( \hat{\mathbf{t}}) \hat{\mathbf{y}}
+$$
+
+$$
+R(F_{ty}\hat{\mathbf{t}} \hat{\mathbf{y}}) = F_{ty} \left(\hat{\mathbf{t}}\cosh\theta - \hat{\mathbf{x}}\sinh\theta\right) \hat{\mathbf{y}}
+$$
+
+$$
+R(F_{tz}\hat{\mathbf{t}} \hat{\mathbf{z}}) = F_{ty} \left(\hat{\mathbf{t}}\cosh\theta - \hat{\mathbf{x}}\sinh\theta\right) \hat{\mathbf{z}}
+$$
+
+
+$$
+R(F_{xy}\hat{\mathbf{x}} \hat{\mathbf{y}}) = F_{xy} \left(\hat{\mathbf{x}}\cosh\theta - \hat{\mathbf{t}}\sinh\theta\right) \hat{\mathbf{y}}
+$$
+
+$$
+R(F_{xz}\hat{\mathbf{x}} \hat{\mathbf{z}}) = F_{xz} \left(\hat{\mathbf{x}}\cosh\theta - \hat{\mathbf{t}}\sinh\theta\right) \hat{\mathbf{z}}
+$$
+
+$$
+R(F_{yz}\hat{\mathbf{y}} \hat{\mathbf{z}}) = F_{xy} \hat{\mathbf{y}}\hat{\mathbf{z}}
+$$
+
+
+|__________| $F_{tx}'$ | $F_{ty}'$    | $F_{tz}'$    | $F_{xy}'$    |  $F_{xz}'$   |  $F_{yz}'$ | 
+|----------|-----------|--------------|--------------|--------------|--------------|------------|
+| $F_{tx}$ |          1|             0|             0|             0|             0|           0|
+| $F_{ty}$ |          0|$+\cosh\theta$|             0|$-\sinh\theta$|             0|           0|
+| $F_{tz}$ |          0|             0|$+\cosh\theta$|             0|$-\sinh\theta$|           0|
+| $F_{xy}$ |          0|$-\sinh\theta$|             0|$+\cosh\theta$|             0|           0|
+| $F_{xy}$ |          0|             0|$-\sinh\theta$|             0|$+\cosh\theta$|           0|
+| $F_{yz}$ |          0|             0|             0|             0|             0|           1|
+| Total    | $F_{tx}$  | $F_{ty}\cosh\theta-F_{xy}\sinh\theta$ | $F_{tz}\cosh\theta-F_{xz}\sinh\theta$ |  $F_{xy}\cosh\theta-F_{ty}\sinh\theta$ |  $F_{xz}\cosh\theta-F_{tz}\sinh\theta$ |  $F_{yz}$ |
+
 ## The Charge as the Source of the Electromagnetic Field
 
 We want to compute a field $\mathbf{F}$ with a vector source $\mathbf{j}$. We want this field to be analogous to a conserved vector field, but since its source is a vector, it will be a bivector. What is the form of a conservation law when adapted for a bivector?

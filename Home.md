@@ -1,6 +1,11 @@
-The goal of this wiki is to compile a document I can refer to.
+The goal of this wiki is to compile a document I can refer to. Geometric algebra (GA) is a formalism for physics which abandons tensors and cross products. I favour it because I find its writing closer to interpretation.
 
-Geometric algebra (GA) is a formalism for physics which abandons tensors and cross products. I favour it because I find its writing closer to interpretation.
+# Using This wiki
+
+If you want to use this wiki, you may read the rest of the basics section of this page for a general idea. I then recommend reading the [[Foundations]] page and moving your way through until you have completed [[Rotation]]. Rotation is perhaps the single most important concept to Geometric Algebra. Once it is mastered, you may tackle the different physics topics as you want. You may also skip the foundations and jump directly into the physics topic of your interest. I try to include in the header of the pages a list of recommended readings you may refer to.
+
+# Basics
+
 Instead of these different mathematical objects, GA allows the multiplication of vectors.
 A bivector (two orthogonal vectors stuck together) anti-commutes.
 

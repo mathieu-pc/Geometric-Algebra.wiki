@@ -1,3 +1,5 @@
+[[Home]]
+
 <details>
 <summary> [[Foundations]] </summary>
 

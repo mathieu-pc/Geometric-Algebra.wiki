@@ -77,6 +77,8 @@ $$
 -\hat{\mathbf{v}}\psi=\psi\hat{\mathbf{t}}
 $$
 
+# Dirac Equation
+
 Now, we start from the momentum equation.
 
 $$

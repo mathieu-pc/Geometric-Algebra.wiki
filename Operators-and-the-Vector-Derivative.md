@@ -52,3 +52,26 @@ Because the vector derivative transforms the same as the coordinate system $\mat
 $$
 R(\nabla)=\nabla
 $$
+
+# Identities
+
+## Dyadic Identity
+
+$$
+(\nabla v_\mu) v \gamma_\nu = \nabla v^2 - (\nabla v) v 
+$$
+
+<details>
+<summary> Proof </summary>
+<p> $(\nabla v_\mu) v \gamma_\nu = \nabla v_\mu \gamma_\nu v_\nu \gamma_\mu$ </p>
+
+<p> When $\mu=\nu$, they are matched and commute freely. Otherwise, they anticommute. So we can anticommute and add twice the matching terms. </p>
+
+<p> $(\nabla v_\mu) v \gamma_\nu = 2 (\nabla v_\mu \gamma_\mu) v_\mu \gamma_\mu - \nabla v_\mu \gamma_\mu \gamma_\nu v_\nu$ </p>
+
+For the matching terms, this now corresponds to the gradient of the square. The anticommuted part is the general product.
+
+<p> $(\nabla v_\mu) v \gamma_\nu = \nabla v^2 - (\nabla v) v$ </p>
+</details>
+
+

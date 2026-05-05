@@ -29,27 +29,27 @@ $$
 We can expand the second term using the symmetric product identity.
 
 $$
-f_\mu = (\nabla v_\mu) v \rho +  \rho v (\nabla v_\mu)
+2f_\mu = (\nabla v_\mu) v \rho +  \rho v (\nabla v_\mu)
 $$
 
 We now multiply on the right by the unit vector $\gamma_\mu$.
 
 $$
-f = (\nabla v_\mu) v \rho \gamma_\mu +  \rho v (\nabla v_\mu) \gamma_\mu
+2f = (\nabla v_\mu) v \rho \gamma_\mu +  \rho v (\nabla v_\mu) \gamma_\mu
 $$
 
 Since the product is associative and $\gamma_\mu$ is constant, we can simplify.
 
 $$
-f = (\nabla v_\mu) v \gamma_\mu \rho  +  \rho v (\nabla v)
+2f = (\nabla v_\mu) v \gamma_\mu \rho  +  \rho v (\nabla v)
 $$
 
 The final term is an identity covered in [[Operators and the Vector Derivative]].
 
 $$
-f =  \nabla v^2 \rho -(\nabla v) v \rho  +  \rho v (\nabla v)
+2f =  \nabla v^2 \rho -(\nabla v) v \rho  +  \rho v (\nabla v)
 $$
 
 $$
-f/\rho =  \nabla v^2 +  v \wedge (\nabla v)
+2f/\rho =  \nabla v^2 +  v \wedge (\nabla v)
 $$

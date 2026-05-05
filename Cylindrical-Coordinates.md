@@ -23,4 +23,4 @@ $$
 \hat{\phi} = \frac{x\hat{\mathbf{y}}-y\hat{\mathbf{x}}}{\sqrt{\left(\vec{\mathbf{x}}+\vec{\mathbf{y}}\right)^2}}
 $$
 
-With this, $\hat{\mathbf{z}},\hat{\mathbf{s}},\hat{\phi}$ form an orthogonal coordinate system.
+With this, $\hat{\mathbf{s}},\hat{\phi},\hat{\mathbf{z}}$ form an orthogonal coordinate system. Additionally, $\hat{\mathbf{s}}\hat{\phi}\hat{\mathbf{z}}=\hat{\mathbf{x}}\hat{\mathbf{y}}\hat{\mathbf{z}}$.

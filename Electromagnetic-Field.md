@@ -177,7 +177,7 @@ $$
 \mathbf{f}=\mathbf{j} \wedge \mathbf{F}
 $$
 
-The anti-symmetry can be interpreted as arising from the action-reaction principal, with all forces being met by an equal opposite. This is also a statement of the conservation of momentum.
+The anti-symmetry can be interpreted as a consequence of the invariance of $\mathbf{v}^2$ which implies that any force acting on the velocity acts as a rotation.
 
 ## Spacetime Rotation of the Electromagnetic Field
 

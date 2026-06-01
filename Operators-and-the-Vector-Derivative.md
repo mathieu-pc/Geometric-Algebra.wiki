@@ -55,6 +55,50 @@ $$
 
 # Identities
 
+## Product Identities
+
+We want to apply the vector derivative $\nabla$ to a product $AB$.
+
+$$
+\nabla (AB) = ?
+$$
+
+Since the chain rule applies, this should give some nice results. However, they are complicated by the commutativity laws.
+
+### Product Identity (Vector Term)
+
+We first consider the case of $\nabla (AB)$ for $A$ being a vector.
+- The derivative orthogonal to $A$ will anti-commute its unit vectors.
+- The derivative parallel to $A$ will commute its unit vectors.
+Thus, we obtain
+
+$$
+\nabla (AB) = (\nabla A) B + (A\cdot\nabla - A\wedge\nabla) B
+$$
+
+<details>
+<summary> Proof </summary>
+
+$\nabla(AB) = e_\mu \delta_\mu (A_\nu e_\nu B)$
+
+$\nabla(AB) = e_\mu e_\nu (\delta_\mu A_\nu) B + e_\mu e_\nu A_\nu \delta_\mu B$
+
+$\nabla(AB) = (\nabla A) B + e_\mu e_\nu A_\nu \delta_\mu B$
+
+Anti commutativity except when $\mu = \nu$.
+
+$\nabla(AB) = (\nabla A) B + (2I_{\nu\mu} - 1)  e_\nu A_\nu e_\mu \delta_\mu B$
+
+The identity corresponds to the symmetric product.
+
+$\nabla(AB) = (\nabla A) B + (2 A\cdot\nabla - A\nabla) B$
+
+$\nabla(AB) = (\nabla A) B + (A\cdot\nabla - A\wedge\nabla) B$
+
+</details>
+
+
+
 ## Dyadic Identity
 
 $$

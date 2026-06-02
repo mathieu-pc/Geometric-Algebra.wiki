@@ -55,7 +55,7 @@ $$
 
 # Identities
 
-## Product Identities
+## Product Rule
 
 We want to apply the vector derivative $\nabla$ to a product $AB$.
 
@@ -65,7 +65,7 @@ $$
 
 Since the chain rule applies, this should give some nice results. However, they are complicated by the commutativity laws.
 
-### Product Identity (Vector Term)
+### Product Rule (Vector Term)
 
 We first consider the case of $\nabla (AB)$ for $A$ being a vector.
 - The derivative orthogonal to $A$ will anti-commute its unit vectors.
@@ -97,6 +97,11 @@ $\nabla(AB) = (\nabla A) B + (A\cdot\nabla - A\wedge\nabla) B$
 
 </details>
 
+### Product Rule (Bivector Term)
+
+Applying the same logic, we find that for a bivector $A$, we instead the reversed product commutator.
+
+$\nabla(AB) = (\nabla A) B + (A\wedge\nabla-A\cdot\nabla) B$
 
 
 ## Dyadic Identity

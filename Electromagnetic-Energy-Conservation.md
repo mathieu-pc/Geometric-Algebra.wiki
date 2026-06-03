@@ -1,15 +1,58 @@
 Also known as the Poynting Theorem
 
-We want to study the classical energy of the electromagnetic field $\mathbf{F}$.
-However, classical field energy is not space-time rotation invariant.
-We must therefore project onto a reference frame.
-Because energy is concerned, it is natural to project onto the temporal component. We can use a sandwich product.
+Let us consider 
 
 $$
-\mathbf{F} \hat{\mathbf{t}} \mathbf{F} = \left(\mathbf{E}+\mathbf{B}\right) \hat{\mathbf{t}} \mathbf{F}
+\mathbf{F} \hat{\mathbf{u}} \mathbf{F}
 $$
 
-Our strategy is then to use this quantity before applying the vector derivative using $\mathbf{\nabla}\mathbf{E}=\mathbf{j}$ from which an expression of form similar to $\mathbf{j}\mathbf{F}$ will be obtained. Then, knowing that the temporal component of $\mathbf{j}\mathbf{F}$ corresponds to the power, we will obtain a conservation law for the electromagnetic energy.
+where $\hat{\mathbf{u}}$ is some arbitrary unit vector.
+
+We can split $\mathbf{F}=\mathbf{U}+\mathbf{V}$ with $\mathbf{U}$ regrouping the planes composed by $\hat{\mathbf{u}}$ and orthogonal unit vectors.
+
+$$
+\mathbf{F} \hat{\mathbf{u}} \mathbf{F} =(\mathbf{U}+\mathbf{V})\hat{\mathbf{u}}(\mathbf{U}+\mathbf{V})
+$$
+
+On $\hat{V}$, $\hat{\mathbf{u}}$ anti-commutes twice. On $\hat{U}$, $\hat{\mathbf{u}}$ anti-commutes once and commutes once.
+
+$$
+\mathbf{F} \hat{\mathbf{u}} \mathbf{F} =\hat{\mathbf{u}}(-\mathbf{U}+\mathbf{V})(\mathbf{U}+\mathbf{V})
+$$
+
+We now apply the product.
+
+$$
+\mathbf{F} \hat{\mathbf{u}} \mathbf{F} =\hat{\mathbf{u}}(-\mathbf{U}^2+\mathbf{V}^2-\mathbf{U}\mathbf{V}+\mathbf{V}\mathbf{U})
+$$
+
+The mixed products correspond to an anti-symmetric product.
+
+$$
+\mathbf{F} \hat{\mathbf{u}} \mathbf{F} =\hat{\mathbf{u}}(-\mathbf{U}^2+\mathbf{V}^2+2\mathbf{V}\wedge\mathbf{U})
+$$
+
+Note that 
+- $\mathbf{U}^2$ is scalar.
+  * Consider that there is a reference frame in which $\mathbf{U}$ can be expressed as purely in the $\mathbf{\hat{u}}\mathbf{\hat{v}}$ plane where $\mathbf{\hat{u}}\perp\mathbf{\hat{v}}$.
+- $\mathbf{V}^2$ is scalar if the number of dimensions is $<4$ (including the dimension $\mathbf{\hat{u}}$ in which $\mathbf{V}$ has no terms).
+  * Same plane products are scalar.
+  * Products that share a single direction are anti-symmetric and cancel given the square.
+  * Products sharing no direction would contribute, but are excluded by the number of dimensions.
+- $\mathbf{V}\wedge\mathbf{U}$ is a bivector that has $\mathbf{\hat{u}}$ for one direction.
+
+This construction is generally called a stress-energy tensor $T$.
+
+$$
+T(\mathbf{\hat{u}})=\mathbf{F} \hat{\mathbf{u}} \mathbf{F}
+$$
+
+Particularly interesting is the temporal orientation of the stress-energy tensor as it separates the electric and magnetic fields.
+
+$$
+T(\mathbf{\hat{t}}) = \hat{\mathbf{t}}(-\mathbf{E}^2+\mathbf{B}^2+2\mathbf{E}\wedge\mathbf{B})
+$$
+
 
 The temporal unit vector is commutes freely with spacial bivectors such as $\mathbf{B}$. Meanwhile, we can express $\mathbf{E}$ as $\hat{\mathbf{t}}\vec{\mathbf{E}}$ to make the sequence of product and commutation easier.
 

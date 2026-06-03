@@ -73,7 +73,7 @@ We first consider the case of $\nabla (AB)$ for $A$ being a vector.
 Thus, we obtain
 
 $$
-\nabla (AB) = (\nabla A) B + (A\cdot\nabla - A\wedge\nabla) B
+\nabla (AB) = (\nabla A) B + 2(A\cdot\nabla - A\wedge\nabla) B
 $$
 
 <details>
@@ -91,9 +91,9 @@ $\nabla(AB) = (\nabla A) B + (2I_{\nu\mu} - 1)  e_\nu A_\nu e_\mu \delta_\mu B$
 
 The identity corresponds to the symmetric product.
 
-$\nabla(AB) = (\nabla A) B + (2 A\cdot\nabla - A\nabla) B$
+$\nabla(AB) = (\nabla A) B + (4 A\cdot\nabla - A\nabla) B$
 
-$\nabla(AB) = (\nabla A) B + (A\cdot\nabla - A\wedge\nabla) B$
+$\nabla(AB) = (\nabla A) B + 2(A\cdot\nabla - A\wedge\nabla) B$
 
 </details>
 
@@ -101,7 +101,7 @@ $\nabla(AB) = (\nabla A) B + (A\cdot\nabla - A\wedge\nabla) B$
 
 Applying the same logic, we find that for a bivector $A$, we instead the reversed product commutator.
 
-$\nabla(AB) = (\nabla A) B + (A\wedge\nabla-A\cdot\nabla) B$
+$\nabla(AB) = (\nabla A) B + 2(A\wedge\nabla-A\cdot\nabla) B$
 
 
 ## Dyadic Identity

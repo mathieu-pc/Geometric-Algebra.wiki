@@ -1,4 +1,6 @@
-The goal of this wiki is to compile a document I can refer to. Geometric algebra (GA) is a formalism for physics which abandons tensors and cross products. I favour it because I find its writing closer to interpretation.
+The goal of this wiki is to compile a document I can refer to. Geometric algebra (GA) is a notation for physics which abandons tensors and cross products. I favour it because I find its writing closer to interpretation. I also prefer GA equations as the avoid the numerous indices which populate so many physics equations in standard notation.
+
+GA is effectively another name for Clifford Algebra given by David Hestenes who is by all appearances a rather eccentric personality. It's unfortunate that one of the premiere physics applications (GA) of the mathematical theory (Clifford Algebra) to physics bears a different name.
 
 # Using This wiki
 

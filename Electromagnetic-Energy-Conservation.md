@@ -1,4 +1,10 @@
-Also known as the Poynting Theorem
+Also known as the Poynting Theorem.
+
+We have the equations $\nabla F = J$ and $FJ-JF=\partial_\tau p$.
+
+It is then natural to ask ourselves if we could write a quantity $T$, the stress-energy tensor, such that $\nabla\times T=\partial_\tau p$ where $\times$ denotes some multiplicative operation.
+
+
 
 Let us consider 
 

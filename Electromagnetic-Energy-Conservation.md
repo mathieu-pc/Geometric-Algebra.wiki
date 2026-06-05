@@ -1,18 +1,57 @@
 Also known as the Poynting Theorem.
 
-We have the equations $\nabla F = J$ and $FJ-JF=\partial_\tau p$.
-
-It is then natural to ask ourselves if we could write a quantity $T$, the stress-energy tensor, such that $\nabla\times T=\partial_\tau p$ where $\times$ denotes some multiplicative operation.
-
-
-
-Let us consider 
+We have the electromagnetic field and force equations.
 
 $$
-\mathbf{F} \hat{\mathbf{u}} \mathbf{F}
+\nabla F = \mathbf{j}
+$$ 
+
+$$
+\mathbf{j}\wedge\mathbf{F}=\partial_\tau \mathbf{p}
 $$
 
-where $\hat{\mathbf{u}}$ is some arbitrary unit vector.
+It is then natural to ask if we could combine the two equations by devising some quantity $\mathbf{T}$, the stress-energy tensor, such that $\nabla\mathbf{T}=\partial_\tau \mathbf{p}$.
+
+Unfortunately, this tensor is difficult to express in terms of GA. It can be taken according to the property $\hat{\mathbf{u}}T=-\mathbf{F} \hat{\mathbf{u}} \mathbf{F}/2$ where $\hat{\mathbf{u}}$ is some arbitrary unit vector. Then, while not knowing exactly what $T$ is, it can be used in computation. In fact, we have
+
+$$
+\nabla \mathbf{T} = \partial_\tau \mathbf{p}.
+$$
+
+<details><summary> Proof </summary>
+$\nabla \mathbf{T} = - \frac{\mathbf{F}\nabla_R \mathbf{F} + \mathbf{F}\nabla_L \mathbf{F}}{2}$
+
+Where $L$ and $R$ subscript indicate that $\nabla$ is applied either left or right.
+
+$\mathbf{F} \nabla_L$ is the inversion of $\mathbf{j}$ ($\nabla \wedge \mathbf{F} = \mathbf{j}$, ergo an anti-symmetric product).
+
+$\nabla \mathbf{T} = -\frac{\mathbf{F}\mathbf{j}-\mathbf{j}\mathbf{F}}{2}$
+
+$\nabla \mathbf{T} = \mathbf{j}\wedge\mathbf{F}$
+
+$\nabla \mathbf{T} = \partial_\tau \mathbf{p}$
+
+</details>
+
+It is clear that $T$ doesn't quite fit into GA. This is in stark contrast with Einstein notation where it can be properly computed.
+
+$$
+T^{\mu\nu}=F^{\mu\alpha}F^{\mu}_\alpha-\frac{1}{4} \eta^{\nu\mu} F_{\alpha\beta}F^{\alpha\beta}
+$$
+
+We can instead express it as the result of a new kind of product, the tensor product $\scriptscriptstyle\otimes$.
+
+$$
+\mathbf{T}=\mathbf{F}{\scriptscriptstyle\otimes} \mathbf{F}
+$$
+
+Along with the $\hat{\mathbf{x}}^2=\pm 1$ and order conventions, the struggle to express $\mathbf{T}$ is one of the most frustrating parts of GA I have encountered so far.
+
+
+
+
+
+
 
 We can split $\mathbf{F}=\mathbf{U}+\mathbf{V}$ with $\mathbf{U}$ regrouping the planes composed by $\hat{\mathbf{u}}$ and orthogonal unit vectors.
 

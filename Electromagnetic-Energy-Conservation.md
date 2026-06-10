@@ -154,13 +154,13 @@ Since the derivative applied to $\mathbf{E}\wedge\mathbf{B}$ (a bivector) must r
 
 $$
 -2\left\langle \nabla\mathbf{T} \right\rangle_t = \partial_t (-\mathbf{E}^2+\mathbf{B}^2)+
-2 \vec{\nabla}\wedge(\mathbf{E}\wedge\mathbf{B})
+2 \vec{\nabla}\wedge(\vec{\mathbf{E}}\wedge\mathbf{B})
 $$
 
 Finally, using that the gradient of the tensor is the force, we have the Poynting theorem.
 
 $$
-\left\langle\mathbf{j}\wedge\mathbf{F}\right\rangle_t = \partial_t\frac{\mathbf{E}^2-\mathbf{B}^2}{2}-\vec{\nabla}\wedge(\mathbf{E}\wedge\mathbf{B})
+\left\langle\mathbf{j}\wedge\mathbf{F}\right\rangle_t = \partial_t\frac{\mathbf{E}^2-\mathbf{B}^2}{2}-\vec{\nabla}\wedge(\vec{\mathbf{E}}\wedge\mathbf{B})
 $$
 
 

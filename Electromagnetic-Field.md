@@ -249,18 +249,30 @@ $$
 -\vec{\nabla}\cdot \vec{\mathbf{E}} \hat{\mathbf{t}} = \rho_0 \hat{\mathbf{t}}
 $$
 
-However, note that in the static case, this can also be written
-
+This can then be written as:
 
 $$
--\nabla \vec{\mathbf{E}} \hat{\mathbf{t}} = \rho_0 \hat{\mathbf{t}}
+-\vec{\nabla}\wedge\vec{\mathbf{E}} \hat{\mathbf{t}} = \rho_0 \hat{\mathbf{t}}
 $$
 
 We can regroup and rotate.
 
 $$
-\nabla \mathbf{F} = \mathbf{j}
+\nabla \wedge \mathbf{F} = \mathbf{j}
 $$
 
+In addition to the electric charge, we can consider the magnetic charge monopole $\mathbf{m}$ as a trivector. Notice how $\mathbf{m}\cdot\mathbf{F}$ is a vector which can be interpreted as the field acting a force on the tri-vector. Then, similarly, we can expect this magnetic charge monopole to exert a field. Through the same argument, we arrive at the symmetric portion of the electromagnetic field source equation.
+
+$$
+\nabla \cdot \mathbf{F} = \mathbf{m}
+$$
+
+Combining these two equations, we get the complete electromagnetic field source equation.
+
+$$
+\nabla \mathbf{F} = \mathbf{j} + \mathbf{m}
+$$
 
 This can be interpreted as a way to extend the typical conservation law to a bivector field. We take a vector $\mathbf{j}$ we know to be the source of some field. However, we are unsure how to express this mathematically. The trick is then to simplify the task. Thus, we find a referential frame where $\mathbf{j}$ is oriented purely in $\hat{\mathbf{t}}$ direction. This is possible because $\mathbf{j}$ itself is conserved. With $\mathbf{j}$ in only the $\hat{\mathbf{t}}$ direction, we can factor $\hat{\mathbf{t}}$ and write the bivector field equation as the conservation law of a vector field. Rotating back into the original referential frame rewards us with the generalized bivector field equation!
+
+The need to refer to the magnetic monopole, a trivector quantity which does not appear in nature, is mysterious! I've found that other approaches also tend to rely on this trivector to complete the equation. The absence of magnetic monopoles is an occasional theoretical deliberation.

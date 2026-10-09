@@ -36,7 +36,7 @@ $\nabla \mathbf{T} = \partial_\tau \mathbf{p}$
 It is clear that $T$ doesn't quite fit into GA. This is in stark contrast with Einstein notation where it can be properly computed.
 
 $$
-T^{\mu\nu}=F^{\mu\alpha}F^{\mu}_\alpha-\frac{1}{4} \eta^{\nu\mu} F_{\alpha\beta}F^{\alpha\beta}
+T^{\mu\nu}=F^{\mu\alpha}F^{\nu}_\alpha-\frac{1}{4} \eta^{\nu\mu} F_{\alpha\beta}F^{\alpha\beta}
 $$
 
 We can instead express it as the result of a new kind of product, the tensor product $\scriptscriptstyle\otimes$.

@@ -114,3 +114,36 @@ f(x) \exp(-ikx)
 $$
 
 Because the integral of the exponentials is orthogonal, we are fitting with a continuous infinity of orthogonal parameters. It follows that our fit is exact. Additionally, our derivation directly gives the inverse transform in its setup.
+
+# Properties
+
+Here is a (non-exhaustive) list of some interesting Fourier Transform properties.
+
+## Derivative
+
+The Fourier Transform of a function $f$ gives that function's transform modulated by $ik$.
+
+$$
+\mathcal{F} \left\\{ \partial_x f \right\\} = ik F(k)
+$$
+
+This is very useful for differential equations.
+
+<details>
+<summary>
+Proof
+</summary>
+
+<p> $\partial_x f = \partial_x \int_{\mathbb{R}} F(k) e^{ikx} \mathrm{d} k$ </p>
+
+<p> Apply the derivative inside the integral. </p>
+
+<p> $\partial_x f = \int_{\mathbb{R}} ik F(k) e^{ikx} \mathrm{d} k$ </p>
+
+<p> $\partial_x f = \mathcal{F}^{-1}\!\left\{ ik F(k) \right\}$ </p>
+
+Applying the Fourier Transform, it follows that
+
+<p> $\mathcal{F}\!\left\{ \partial_x f \right\} = ik F(k)$ </p>
+
+</details>
